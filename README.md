@@ -1,3 +1,10 @@
+🚀 **[CLICK HERE TO VIEW THE LIVE WEBSITE](https://ecoflow-ai-tabinda.streamlit.app/)**
+
+🌐 **Live Demo:** https://ecoflow-ai-tabinda.streamlit.app/
+
+---
+
+
 # EcoFlow AI — AI-Based Waste Generation Prediction and Smart Collection Optimizer
 
 > **Engineering Mini-Project**  
