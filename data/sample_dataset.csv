@@ -1,0 +1,1465 @@
+date,location,waste_quantity_kg,day_of_week,month,is_weekend,temperature_celsius,rainfall_mm
+2024-06-01,Administrative Block,2.21,Saturday,6,1,25.2,2.8
+2024-06-01,Boys Hostel,13.41,Saturday,6,1,25.2,2.8
+2024-06-01,College Canteen,14.27,Saturday,6,1,25.2,2.8
+2024-06-01,Girls Hostel,14.97,Saturday,6,1,25.2,2.8
+2024-06-01,Library,2.22,Saturday,6,1,25.2,2.8
+2024-06-01,Main Academic Block,7.05,Saturday,6,1,25.2,2.8
+2024-06-01,Parking Area,3.27,Saturday,6,1,25.2,2.8
+2024-06-01,Sports Ground,10.65,Saturday,6,1,25.2,2.8
+2024-06-02,Administrative Block,0.1,Sunday,6,1,23.8,2.4
+2024-06-02,Boys Hostel,12.59,Sunday,6,1,23.8,2.4
+2024-06-02,College Canteen,12.85,Sunday,6,1,23.8,2.4
+2024-06-02,Girls Hostel,9.27,Sunday,6,1,23.8,2.4
+2024-06-02,Library,0.43,Sunday,6,1,23.8,2.4
+2024-06-02,Main Academic Block,0.17,Sunday,6,1,23.8,2.4
+2024-06-02,Parking Area,,Sunday,6,1,23.8,2.4
+2024-06-02,Sports Ground,9.87,Sunday,6,1,23.8,2.4
+2024-06-03,Administrative Block,,Monday,6,0,26.7,2.7
+2024-06-03,Boys Hostel,14.28,Monday,6,0,26.7,2.7
+2024-06-03,College Canteen,24.24,Monday,6,0,26.7,2.7
+2024-06-03,Girls Hostel,8.97,Monday,6,0,26.7,2.7
+2024-06-03,Library,4.85,Monday,6,0,26.7,2.7
+2024-06-03,Main Academic Block,8.15,Monday,6,0,26.7,2.7
+2024-06-03,Parking Area,4.38,Monday,6,0,26.7,2.7
+2024-06-03,Sports Ground,3.92,Monday,6,0,26.7,2.7
+2024-06-04,Administrative Block,6.76,Tuesday,6,0,23.6,5.5
+2024-06-04,Boys Hostel,10.95,Tuesday,6,0,23.6,5.5
+2024-06-04,College Canteen,19.95,Tuesday,6,0,23.6,5.5
+2024-06-04,Girls Hostel,11.96,Tuesday,6,0,23.6,5.5
+2024-06-04,Library,6.49,Tuesday,6,0,23.6,5.5
+2024-06-04,Main Academic Block,8.88,Tuesday,6,0,23.6,5.5
+2024-06-04,Parking Area,2.04,Tuesday,6,0,23.6,5.5
+2024-06-04,Sports Ground,2.61,Tuesday,6,0,23.6,5.5
+2024-06-05,Administrative Block,4.21,Wednesday,6,0,25.6,3.2
+2024-06-05,Boys Hostel,12.2,Wednesday,6,0,25.6,3.2
+2024-06-05,College Canteen,19.6,Wednesday,6,0,25.6,3.2
+2024-06-05,Girls Hostel,10.49,Wednesday,6,0,25.6,3.2
+2024-06-05,Library,3.73,Wednesday,6,0,25.6,3.2
+2024-06-05,Main Academic Block,,Wednesday,6,0,25.6,3.2
+2024-06-05,Parking Area,5.06,Wednesday,6,0,25.6,3.2
+2024-06-05,Sports Ground,5.62,Wednesday,6,0,25.6,3.2
+2024-06-06,Administrative Block,7.77,Thursday,6,0,25.0,2.5
+2024-06-06,Boys Hostel,16.33,Thursday,6,0,25.0,2.5
+2024-06-06,College Canteen,17.63,Thursday,6,0,25.0,2.5
+2024-06-06,Girls Hostel,38.84,Thursday,6,0,25.0,2.5
+2024-06-06,Library,6.74,Thursday,6,0,25.0,2.5
+2024-06-06,Main Academic Block,,Thursday,6,0,25.0,2.5
+2024-06-06,Parking Area,3.69,Thursday,6,0,25.0,2.5
+2024-06-06,Sports Ground,5.6,Thursday,6,0,25.0,2.5
+2024-06-07,Administrative Block,5.66,Friday,6,0,23.8,2.8
+2024-06-07,Boys Hostel,17.39,Friday,6,0,23.8,2.8
+2024-06-07,College Canteen,20.13,Friday,6,0,23.8,2.8
+2024-06-07,Girls Hostel,11.34,Friday,6,0,23.8,2.8
+2024-06-07,Library,,Friday,6,0,23.8,2.8
+2024-06-07,Main Academic Block,8.61,Friday,6,0,23.8,2.8
+2024-06-07,Parking Area,5.0,Friday,6,0,23.8,2.8
+2024-06-07,Sports Ground,5.65,Friday,6,0,23.8,2.8
+2024-06-08,Administrative Block,0.1,Saturday,6,1,25.0,5.1
+2024-06-08,Boys Hostel,16.05,Saturday,6,1,25.0,5.1
+2024-06-08,College Canteen,11.87,Saturday,6,1,25.0,5.1
+2024-06-08,Girls Hostel,11.69,Saturday,6,1,25.0,5.1
+2024-06-08,Library,0.1,Saturday,6,1,25.0,5.1
+2024-06-08,Main Academic Block,7.13,Saturday,6,1,25.0,5.1
+2024-06-08,Parking Area,2.2,Saturday,6,1,25.0,5.1
+2024-06-08,Sports Ground,11.67,Saturday,6,1,25.0,5.1
+2024-06-09,Administrative Block,2.17,Sunday,6,1,24.2,3.5
+2024-06-09,Boys Hostel,12.75,Sunday,6,1,24.2,3.5
+2024-06-09,College Canteen,17.17,Sunday,6,1,24.2,3.5
+2024-06-09,Girls Hostel,13.51,Sunday,6,1,24.2,3.5
+2024-06-09,Library,1.53,Sunday,6,1,24.2,3.5
+2024-06-09,Main Academic Block,2.96,Sunday,6,1,24.2,3.5
+2024-06-09,Parking Area,2.83,Sunday,6,1,24.2,3.5
+2024-06-09,Sports Ground,10.55,Sunday,6,1,24.2,3.5
+2024-06-10,Administrative Block,6.2,Monday,6,0,24.6,4.3
+2024-06-10,Boys Hostel,10.34,Monday,6,0,24.6,4.3
+2024-06-10,College Canteen,21.54,Monday,6,0,24.6,4.3
+2024-06-10,Girls Hostel,12.15,Monday,6,0,24.6,4.3
+2024-06-10,Library,5.03,Monday,6,0,24.6,4.3
+2024-06-10,Main Academic Block,10.34,Monday,6,0,24.6,4.3
+2024-06-10,Parking Area,4.26,Monday,6,0,24.6,4.3
+2024-06-10,Sports Ground,5.01,Monday,6,0,24.6,4.3
+2024-06-11,Administrative Block,6.4,Tuesday,6,0,22.4,2.4
+2024-06-11,Boys Hostel,15.01,Tuesday,6,0,22.4,2.4
+2024-06-11,College Canteen,18.8,Tuesday,6,0,22.4,2.4
+2024-06-11,Girls Hostel,15.65,Tuesday,6,0,22.4,2.4
+2024-06-11,Library,5.31,Tuesday,6,0,22.4,2.4
+2024-06-11,Main Academic Block,9.4,Tuesday,6,0,22.4,2.4
+2024-06-11,Parking Area,4.17,Tuesday,6,0,22.4,2.4
+2024-06-11,Sports Ground,5.46,Tuesday,6,0,22.4,2.4
+2024-06-12,Administrative Block,7.48,Wednesday,6,0,21.6,3.0
+2024-06-12,Boys Hostel,14.75,Wednesday,6,0,21.6,3.0
+2024-06-12,College Canteen,20.21,Wednesday,6,0,21.6,3.0
+2024-06-12,Girls Hostel,11.42,Wednesday,6,0,21.6,3.0
+2024-06-12,Library,5.27,Wednesday,6,0,21.6,3.0
+2024-06-12,Main Academic Block,15.93,Wednesday,6,0,21.6,3.0
+2024-06-12,Parking Area,2.83,Wednesday,6,0,21.6,3.0
+2024-06-12,Sports Ground,7.06,Wednesday,6,0,21.6,3.0
+2024-06-13,Administrative Block,5.85,Thursday,6,0,25.7,1.8
+2024-06-13,Boys Hostel,19.48,Thursday,6,0,25.7,1.8
+2024-06-13,College Canteen,24.91,Thursday,6,0,25.7,1.8
+2024-06-13,Girls Hostel,9.32,Thursday,6,0,25.7,1.8
+2024-06-13,Library,6.2,Thursday,6,0,25.7,1.8
+2024-06-13,Main Academic Block,8.2,Thursday,6,0,25.7,1.8
+2024-06-13,Parking Area,3.43,Thursday,6,0,25.7,1.8
+2024-06-13,Sports Ground,5.18,Thursday,6,0,25.7,1.8
+2024-06-14,Administrative Block,4.9,Friday,6,0,22.2,3.1
+2024-06-14,Boys Hostel,17.87,Friday,6,0,22.2,3.1
+2024-06-14,College Canteen,20.28,Friday,6,0,22.2,3.1
+2024-06-14,Girls Hostel,9.78,Friday,6,0,22.2,3.1
+2024-06-14,Library,4.4,Friday,6,0,22.2,3.1
+2024-06-14,Main Academic Block,11.95,Friday,6,0,22.2,3.1
+2024-06-14,Parking Area,3.68,Friday,6,0,22.2,3.1
+2024-06-14,Sports Ground,6.46,Friday,6,0,22.2,3.1
+2024-06-15,Administrative Block,1.89,Saturday,6,1,24.8,4.7
+2024-06-15,Boys Hostel,15.95,Saturday,6,1,24.8,4.7
+2024-06-15,College Canteen,6.37,Saturday,6,1,24.8,4.7
+2024-06-15,Girls Hostel,8.78,Saturday,6,1,24.8,4.7
+2024-06-15,Library,2.81,Saturday,6,1,24.8,4.7
+2024-06-15,Main Academic Block,4.37,Saturday,6,1,24.8,4.7
+2024-06-15,Parking Area,1.18,Saturday,6,1,24.8,4.7
+2024-06-15,Sports Ground,12.44,Saturday,6,1,24.8,4.7
+2024-06-16,Administrative Block,2.35,Sunday,6,1,24.9,3.5
+2024-06-16,Boys Hostel,12.21,Sunday,6,1,24.9,3.5
+2024-06-16,College Canteen,9.62,Sunday,6,1,24.9,3.5
+2024-06-16,Girls Hostel,15.6,Sunday,6,1,24.9,3.5
+2024-06-16,Library,2.85,Sunday,6,1,24.9,3.5
+2024-06-16,Main Academic Block,4.46,Sunday,6,1,24.9,3.5
+2024-06-16,Parking Area,2.97,Sunday,6,1,24.9,3.5
+2024-06-16,Sports Ground,9.36,Sunday,6,1,24.9,3.5
+2024-06-17,Administrative Block,5.52,Monday,6,0,23.0,4.0
+2024-06-17,Boys Hostel,15.03,Monday,6,0,23.0,4.0
+2024-06-17,College Canteen,28.06,Monday,6,0,23.0,4.0
+2024-06-17,Girls Hostel,13.31,Monday,6,0,23.0,4.0
+2024-06-17,Library,6.66,Monday,6,0,23.0,4.0
+2024-06-17,Main Academic Block,9.36,Monday,6,0,23.0,4.0
+2024-06-17,Parking Area,5.9,Monday,6,0,23.0,4.0
+2024-06-17,Sports Ground,4.56,Monday,6,0,23.0,4.0
+2024-06-18,Administrative Block,10.04,Tuesday,6,0,23.2,1.9
+2024-06-18,Boys Hostel,16.07,Tuesday,6,0,23.2,1.9
+2024-06-18,College Canteen,19.73,Tuesday,6,0,23.2,1.9
+2024-06-18,Girls Hostel,11.53,Tuesday,6,0,23.2,1.9
+2024-06-18,Library,5.83,Tuesday,6,0,23.2,1.9
+2024-06-18,Main Academic Block,11.68,Tuesday,6,0,23.2,1.9
+2024-06-18,Parking Area,5.45,Tuesday,6,0,23.2,1.9
+2024-06-18,Sports Ground,,Tuesday,6,0,23.2,1.9
+2024-06-19,Administrative Block,4.53,Wednesday,6,0,25.4,1.9
+2024-06-19,Boys Hostel,15.79,Wednesday,6,0,25.4,1.9
+2024-06-19,College Canteen,16.25,Wednesday,6,0,25.4,1.9
+2024-06-19,Girls Hostel,12.54,Wednesday,6,0,25.4,1.9
+2024-06-19,Library,5.23,Wednesday,6,0,25.4,1.9
+2024-06-19,Main Academic Block,11.96,Wednesday,6,0,25.4,1.9
+2024-06-19,Parking Area,3.93,Wednesday,6,0,25.4,1.9
+2024-06-19,Sports Ground,3.48,Wednesday,6,0,25.4,1.9
+2024-06-20,Administrative Block,5.01,Thursday,6,0,23.8,4.1
+2024-06-20,Boys Hostel,14.96,Thursday,6,0,23.8,4.1
+2024-06-20,College Canteen,20.75,Thursday,6,0,23.8,4.1
+2024-06-20,Girls Hostel,44.22,Thursday,6,0,23.8,4.1
+2024-06-20,Library,5.71,Thursday,6,0,23.8,4.1
+2024-06-20,Main Academic Block,8.51,Thursday,6,0,23.8,4.1
+2024-06-20,Parking Area,4.15,Thursday,6,0,23.8,4.1
+2024-06-20,Sports Ground,5.1,Thursday,6,0,23.8,4.1
+2024-06-21,Administrative Block,11.51,Friday,6,0,25.0,3.7
+2024-06-21,Boys Hostel,11.66,Friday,6,0,25.0,3.7
+2024-06-21,College Canteen,27.79,Friday,6,0,25.0,3.7
+2024-06-21,Girls Hostel,12.63,Friday,6,0,25.0,3.7
+2024-06-21,Library,3.85,Friday,6,0,25.0,3.7
+2024-06-21,Main Academic Block,13.11,Friday,6,0,25.0,3.7
+2024-06-21,Parking Area,4.51,Friday,6,0,25.0,3.7
+2024-06-21,Sports Ground,5.93,Friday,6,0,25.0,3.7
+2024-06-22,Administrative Block,1.61,Saturday,6,1,25.4,4.5
+2024-06-22,Boys Hostel,,Saturday,6,1,25.4,4.5
+2024-06-22,College Canteen,15.34,Saturday,6,1,25.4,4.5
+2024-06-22,Girls Hostel,9.8,Saturday,6,1,25.4,4.5
+2024-06-22,Library,2.12,Saturday,6,1,25.4,4.5
+2024-06-22,Main Academic Block,5.3,Saturday,6,1,25.4,4.5
+2024-06-22,Parking Area,2.26,Saturday,6,1,25.4,4.5
+2024-06-22,Sports Ground,10.63,Saturday,6,1,25.4,4.5
+2024-06-23,Administrative Block,2.38,Sunday,6,1,28.0,0.5
+2024-06-23,Boys Hostel,,Sunday,6,1,28.0,0.5
+2024-06-23,College Canteen,14.4,Sunday,6,1,28.0,0.5
+2024-06-23,Girls Hostel,11.64,Sunday,6,1,28.0,0.5
+2024-06-23,Library,1.93,Sunday,6,1,28.0,0.5
+2024-06-23,Main Academic Block,0.77,Sunday,6,1,28.0,0.5
+2024-06-23,Parking Area,1.42,Sunday,6,1,28.0,0.5
+2024-06-23,Sports Ground,10.21,Sunday,6,1,28.0,0.5
+2024-06-24,Administrative Block,7.61,Monday,6,0,23.4,3.3
+2024-06-24,Boys Hostel,15.58,Monday,6,0,23.4,3.3
+2024-06-24,College Canteen,24.16,Monday,6,0,23.4,3.3
+2024-06-24,Girls Hostel,7.04,Monday,6,0,23.4,3.3
+2024-06-24,Library,8.07,Monday,6,0,23.4,3.3
+2024-06-24,Main Academic Block,9.7,Monday,6,0,23.4,3.3
+2024-06-24,Parking Area,4.19,Monday,6,0,23.4,3.3
+2024-06-24,Sports Ground,3.81,Monday,6,0,23.4,3.3
+2024-06-25,Administrative Block,,Tuesday,6,0,23.3,2.8
+2024-06-25,Boys Hostel,13.16,Tuesday,6,0,23.3,2.8
+2024-06-25,College Canteen,21.77,Tuesday,6,0,23.3,2.8
+2024-06-25,Girls Hostel,10.46,Tuesday,6,0,23.3,2.8
+2024-06-25,Library,4.06,Tuesday,6,0,23.3,2.8
+2024-06-25,Main Academic Block,12.73,Tuesday,6,0,23.3,2.8
+2024-06-25,Parking Area,3.35,Tuesday,6,0,23.3,2.8
+2024-06-25,Sports Ground,8.18,Tuesday,6,0,23.3,2.8
+2024-06-26,Administrative Block,7.51,Wednesday,6,0,22.6,4.2
+2024-06-26,Boys Hostel,12.79,Wednesday,6,0,22.6,4.2
+2024-06-26,College Canteen,27.43,Wednesday,6,0,22.6,4.2
+2024-06-26,Girls Hostel,14.29,Wednesday,6,0,22.6,4.2
+2024-06-26,Library,3.68,Wednesday,6,0,22.6,4.2
+2024-06-26,Main Academic Block,13.06,Wednesday,6,0,22.6,4.2
+2024-06-26,Parking Area,3.29,Wednesday,6,0,22.6,4.2
+2024-06-26,Sports Ground,5.8,Wednesday,6,0,22.6,4.2
+2024-06-27,Administrative Block,6.67,Thursday,6,0,23.1,2.9
+2024-06-27,Boys Hostel,10.88,Thursday,6,0,23.1,2.9
+2024-06-27,College Canteen,8.66,Thursday,6,0,23.1,2.9
+2024-06-27,Girls Hostel,15.09,Thursday,6,0,23.1,2.9
+2024-06-27,Library,5.2,Thursday,6,0,23.1,2.9
+2024-06-27,Main Academic Block,8.95,Thursday,6,0,23.1,2.9
+2024-06-27,Parking Area,2.57,Thursday,6,0,23.1,2.9
+2024-06-27,Sports Ground,4.21,Thursday,6,0,23.1,2.9
+2024-06-28,Administrative Block,,Friday,6,0,26.7,1.1
+2024-06-28,Boys Hostel,15.16,Friday,6,0,26.7,1.1
+2024-06-28,College Canteen,28.07,Friday,6,0,26.7,1.1
+2024-06-28,Girls Hostel,11.94,Friday,6,0,26.7,1.1
+2024-06-28,Library,4.32,Friday,6,0,26.7,1.1
+2024-06-28,Main Academic Block,11.02,Friday,6,0,26.7,1.1
+2024-06-28,Parking Area,3.4,Friday,6,0,26.7,1.1
+2024-06-28,Sports Ground,5.13,Friday,6,0,26.7,1.1
+2024-06-29,Administrative Block,,Saturday,6,1,24.7,3.9
+2024-06-29,Boys Hostel,,Saturday,6,1,24.7,3.9
+2024-06-29,College Canteen,17.55,Saturday,6,1,24.7,3.9
+2024-06-29,Girls Hostel,11.17,Saturday,6,1,24.7,3.9
+2024-06-29,Library,5.06,Saturday,6,1,24.7,3.9
+2024-06-29,Main Academic Block,1.52,Saturday,6,1,24.7,3.9
+2024-06-29,Parking Area,3.09,Saturday,6,1,24.7,3.9
+2024-06-29,Sports Ground,12.01,Saturday,6,1,24.7,3.9
+2024-06-30,Administrative Block,2.32,Sunday,6,1,24.2,2.3
+2024-06-30,Boys Hostel,12.27,Sunday,6,1,24.2,2.3
+2024-06-30,College Canteen,9.94,Sunday,6,1,24.2,2.3
+2024-06-30,Girls Hostel,13.48,Sunday,6,1,24.2,2.3
+2024-06-30,Library,17.78,Sunday,6,1,24.2,2.3
+2024-06-30,Main Academic Block,5.7,Sunday,6,1,24.2,2.3
+2024-06-30,Parking Area,2.81,Sunday,6,1,24.2,2.3
+2024-06-30,Sports Ground,12.96,Sunday,6,1,24.2,2.3
+2024-07-01,Administrative Block,6.56,Monday,7,0,22.0,2.7
+2024-07-01,Boys Hostel,14.99,Monday,7,0,22.0,2.7
+2024-07-01,College Canteen,27.82,Monday,7,0,22.0,2.7
+2024-07-01,Girls Hostel,14.89,Monday,7,0,22.0,2.7
+2024-07-01,Library,,Monday,7,0,22.0,2.7
+2024-07-01,Main Academic Block,12.77,Monday,7,0,22.0,2.7
+2024-07-01,Parking Area,3.61,Monday,7,0,22.0,2.7
+2024-07-01,Sports Ground,6.23,Monday,7,0,22.0,2.7
+2024-07-02,Administrative Block,6.66,Tuesday,7,0,22.7,5.5
+2024-07-02,Boys Hostel,14.75,Tuesday,7,0,22.7,5.5
+2024-07-02,College Canteen,,Tuesday,7,0,22.7,5.5
+2024-07-02,Girls Hostel,13.58,Tuesday,7,0,22.7,5.5
+2024-07-02,Library,7.34,Tuesday,7,0,22.7,5.5
+2024-07-02,Main Academic Block,13.18,Tuesday,7,0,22.7,5.5
+2024-07-02,Parking Area,3.89,Tuesday,7,0,22.7,5.5
+2024-07-02,Sports Ground,5.83,Tuesday,7,0,22.7,5.5
+2024-07-03,Administrative Block,7.64,Wednesday,7,0,23.1,4.7
+2024-07-03,Boys Hostel,11.66,Wednesday,7,0,23.1,4.7
+2024-07-03,College Canteen,18.14,Wednesday,7,0,23.1,4.7
+2024-07-03,Girls Hostel,14.62,Wednesday,7,0,23.1,4.7
+2024-07-03,Library,4.57,Wednesday,7,0,23.1,4.7
+2024-07-03,Main Academic Block,15.73,Wednesday,7,0,23.1,4.7
+2024-07-03,Parking Area,4.99,Wednesday,7,0,23.1,4.7
+2024-07-03,Sports Ground,6.37,Wednesday,7,0,23.1,4.7
+2024-07-04,Administrative Block,6.09,Thursday,7,0,23.0,2.2
+2024-07-04,Boys Hostel,14.33,Thursday,7,0,23.0,2.2
+2024-07-04,College Canteen,21.27,Thursday,7,0,23.0,2.2
+2024-07-04,Girls Hostel,10.26,Thursday,7,0,23.0,2.2
+2024-07-04,Library,6.95,Thursday,7,0,23.0,2.2
+2024-07-04,Main Academic Block,10.2,Thursday,7,0,23.0,2.2
+2024-07-04,Parking Area,3.88,Thursday,7,0,23.0,2.2
+2024-07-04,Sports Ground,5.99,Thursday,7,0,23.0,2.2
+2024-07-05,Administrative Block,6.55,Friday,7,0,22.0,4.1
+2024-07-05,Boys Hostel,,Friday,7,0,22.0,4.1
+2024-07-05,College Canteen,26.06,Friday,7,0,22.0,4.1
+2024-07-05,Girls Hostel,8.89,Friday,7,0,22.0,4.1
+2024-07-05,Library,5.21,Friday,7,0,22.0,4.1
+2024-07-05,Main Academic Block,10.54,Friday,7,0,22.0,4.1
+2024-07-05,Parking Area,2.79,Friday,7,0,22.0,4.1
+2024-07-05,Sports Ground,3.96,Friday,7,0,22.0,4.1
+2024-07-06,Administrative Block,0.5,Saturday,7,1,23.4,6.1
+2024-07-06,Boys Hostel,12.19,Saturday,7,1,23.4,6.1
+2024-07-06,College Canteen,,Saturday,7,1,23.4,6.1
+2024-07-06,Girls Hostel,12.03,Saturday,7,1,23.4,6.1
+2024-07-06,Library,2.6,Saturday,7,1,23.4,6.1
+2024-07-06,Main Academic Block,3.88,Saturday,7,1,23.4,6.1
+2024-07-06,Parking Area,2.34,Saturday,7,1,23.4,6.1
+2024-07-06,Sports Ground,12.66,Saturday,7,1,23.4,6.1
+2024-07-07,Administrative Block,0.57,Sunday,7,1,23.6,6.2
+2024-07-07,Boys Hostel,13.7,Sunday,7,1,23.6,6.2
+2024-07-07,College Canteen,12.22,Sunday,7,1,23.6,6.2
+2024-07-07,Girls Hostel,12.57,Sunday,7,1,23.6,6.2
+2024-07-07,Library,3.45,Sunday,7,1,23.6,6.2
+2024-07-07,Main Academic Block,5.0,Sunday,7,1,23.6,6.2
+2024-07-07,Parking Area,2.64,Sunday,7,1,23.6,6.2
+2024-07-07,Sports Ground,12.25,Sunday,7,1,23.6,6.2
+2024-07-08,Administrative Block,5.77,Monday,7,0,23.0,4.5
+2024-07-08,Boys Hostel,12.78,Monday,7,0,23.0,4.5
+2024-07-08,College Canteen,30.28,Monday,7,0,23.0,4.5
+2024-07-08,Girls Hostel,13.99,Monday,7,0,23.0,4.5
+2024-07-08,Library,8.36,Monday,7,0,23.0,4.5
+2024-07-08,Main Academic Block,13.47,Monday,7,0,23.0,4.5
+2024-07-08,Parking Area,4.38,Monday,7,0,23.0,4.5
+2024-07-08,Sports Ground,9.19,Monday,7,0,23.0,4.5
+2024-07-09,Administrative Block,6.08,Tuesday,7,0,22.0,2.7
+2024-07-09,Boys Hostel,15.08,Tuesday,7,0,22.0,2.7
+2024-07-09,College Canteen,13.57,Tuesday,7,0,22.0,2.7
+2024-07-09,Girls Hostel,12.83,Tuesday,7,0,22.0,2.7
+2024-07-09,Library,4.86,Tuesday,7,0,22.0,2.7
+2024-07-09,Main Academic Block,10.5,Tuesday,7,0,22.0,2.7
+2024-07-09,Parking Area,6.08,Tuesday,7,0,22.0,2.7
+2024-07-09,Sports Ground,6.96,Tuesday,7,0,22.0,2.7
+2024-07-10,Administrative Block,8.43,Wednesday,7,0,21.9,4.5
+2024-07-10,Boys Hostel,13.53,Wednesday,7,0,21.9,4.5
+2024-07-10,College Canteen,16.38,Wednesday,7,0,21.9,4.5
+2024-07-10,Girls Hostel,8.31,Wednesday,7,0,21.9,4.5
+2024-07-10,Library,7.19,Wednesday,7,0,21.9,4.5
+2024-07-10,Main Academic Block,15.21,Wednesday,7,0,21.9,4.5
+2024-07-10,Parking Area,5.55,Wednesday,7,0,21.9,4.5
+2024-07-10,Sports Ground,5.04,Wednesday,7,0,21.9,4.5
+2024-07-11,Administrative Block,7.49,Thursday,7,0,21.1,2.7
+2024-07-11,Boys Hostel,16.26,Thursday,7,0,21.1,2.7
+2024-07-11,College Canteen,21.02,Thursday,7,0,21.1,2.7
+2024-07-11,Girls Hostel,9.73,Thursday,7,0,21.1,2.7
+2024-07-11,Library,14.85,Thursday,7,0,21.1,2.7
+2024-07-11,Main Academic Block,11.64,Thursday,7,0,21.1,2.7
+2024-07-11,Parking Area,4.06,Thursday,7,0,21.1,2.7
+2024-07-11,Sports Ground,5.47,Thursday,7,0,21.1,2.7
+2024-07-12,Administrative Block,6.91,Friday,7,0,23.9,1.8
+2024-07-12,Boys Hostel,12.83,Friday,7,0,23.9,1.8
+2024-07-12,College Canteen,19.83,Friday,7,0,23.9,1.8
+2024-07-12,Girls Hostel,15.49,Friday,7,0,23.9,1.8
+2024-07-12,Library,6.17,Friday,7,0,23.9,1.8
+2024-07-12,Main Academic Block,14.11,Friday,7,0,23.9,1.8
+2024-07-12,Parking Area,4.32,Friday,7,0,23.9,1.8
+2024-07-12,Sports Ground,7.37,Friday,7,0,23.9,1.8
+2024-07-13,Administrative Block,0.1,Saturday,7,1,25.5,6.6
+2024-07-13,Boys Hostel,18.12,Saturday,7,1,25.5,6.6
+2024-07-13,College Canteen,11.73,Saturday,7,1,25.5,6.6
+2024-07-13,Girls Hostel,9.95,Saturday,7,1,25.5,6.6
+2024-07-13,Library,3.4,Saturday,7,1,25.5,6.6
+2024-07-13,Main Academic Block,6.14,Saturday,7,1,25.5,6.6
+2024-07-13,Parking Area,3.31,Saturday,7,1,25.5,6.6
+2024-07-13,Sports Ground,13.98,Saturday,7,1,25.5,6.6
+2024-07-14,Administrative Block,1.5,Sunday,7,1,21.6,0.3
+2024-07-14,Boys Hostel,14.89,Sunday,7,1,21.6,0.3
+2024-07-14,College Canteen,11.66,Sunday,7,1,21.6,0.3
+2024-07-14,Girls Hostel,15.66,Sunday,7,1,21.6,0.3
+2024-07-14,Library,4.43,Sunday,7,1,21.6,0.3
+2024-07-14,Main Academic Block,5.64,Sunday,7,1,21.6,0.3
+2024-07-14,Parking Area,1.24,Sunday,7,1,21.6,0.3
+2024-07-14,Sports Ground,9.01,Sunday,7,1,21.6,0.3
+2024-07-15,Administrative Block,5.45,Monday,7,0,23.5,3.6
+2024-07-15,Boys Hostel,16.37,Monday,7,0,23.5,3.6
+2024-07-15,College Canteen,17.96,Monday,7,0,23.5,3.6
+2024-07-15,Girls Hostel,12.88,Monday,7,0,23.5,3.6
+2024-07-15,Library,4.21,Monday,7,0,23.5,3.6
+2024-07-15,Main Academic Block,11.37,Monday,7,0,23.5,3.6
+2024-07-15,Parking Area,3.26,Monday,7,0,23.5,3.6
+2024-07-15,Sports Ground,4.33,Monday,7,0,23.5,3.6
+2024-07-16,Administrative Block,5.27,Tuesday,7,0,22.9,5.3
+2024-07-16,Boys Hostel,12.72,Tuesday,7,0,22.9,5.3
+2024-07-16,College Canteen,17.55,Tuesday,7,0,22.9,5.3
+2024-07-16,Girls Hostel,11.84,Tuesday,7,0,22.9,5.3
+2024-07-16,Library,5.14,Tuesday,7,0,22.9,5.3
+2024-07-16,Main Academic Block,12.56,Tuesday,7,0,22.9,5.3
+2024-07-16,Parking Area,3.16,Tuesday,7,0,22.9,5.3
+2024-07-16,Sports Ground,4.25,Tuesday,7,0,22.9,5.3
+2024-07-17,Administrative Block,6.08,Wednesday,7,0,25.4,3.7
+2024-07-17,Boys Hostel,14.15,Wednesday,7,0,25.4,3.7
+2024-07-17,College Canteen,18.55,Wednesday,7,0,25.4,3.7
+2024-07-17,Girls Hostel,13.43,Wednesday,7,0,25.4,3.7
+2024-07-17,Library,,Wednesday,7,0,25.4,3.7
+2024-07-17,Main Academic Block,11.98,Wednesday,7,0,25.4,3.7
+2024-07-17,Parking Area,4.96,Wednesday,7,0,25.4,3.7
+2024-07-17,Sports Ground,4.3,Wednesday,7,0,25.4,3.7
+2024-07-18,Administrative Block,8.28,Thursday,7,0,22.7,0.0
+2024-07-18,Boys Hostel,14.08,Thursday,7,0,22.7,0.0
+2024-07-18,College Canteen,15.7,Thursday,7,0,22.7,0.0
+2024-07-18,Girls Hostel,,Thursday,7,0,22.7,0.0
+2024-07-18,Library,14.5,Thursday,7,0,22.7,0.0
+2024-07-18,Main Academic Block,14.28,Thursday,7,0,22.7,0.0
+2024-07-18,Parking Area,4.51,Thursday,7,0,22.7,0.0
+2024-07-18,Sports Ground,10.79,Thursday,7,0,22.7,0.0
+2024-07-19,Administrative Block,7.97,Friday,7,0,22.8,2.1
+2024-07-19,Boys Hostel,,Friday,7,0,22.8,2.1
+2024-07-19,College Canteen,19.58,Friday,7,0,22.8,2.1
+2024-07-19,Girls Hostel,10.65,Friday,7,0,22.8,2.1
+2024-07-19,Library,4.87,Friday,7,0,22.8,2.1
+2024-07-19,Main Academic Block,11.96,Friday,7,0,22.8,2.1
+2024-07-19,Parking Area,3.12,Friday,7,0,22.8,2.1
+2024-07-19,Sports Ground,8.29,Friday,7,0,22.8,2.1
+2024-07-20,Administrative Block,0.1,Saturday,7,1,23.0,6.1
+2024-07-20,Boys Hostel,16.05,Saturday,7,1,23.0,6.1
+2024-07-20,College Canteen,12.87,Saturday,7,1,23.0,6.1
+2024-07-20,Girls Hostel,9.79,Saturday,7,1,23.0,6.1
+2024-07-20,Library,4.45,Saturday,7,1,23.0,6.1
+2024-07-20,Main Academic Block,2.48,Saturday,7,1,23.0,6.1
+2024-07-20,Parking Area,2.43,Saturday,7,1,23.0,6.1
+2024-07-20,Sports Ground,10.5,Saturday,7,1,23.0,6.1
+2024-07-21,Administrative Block,18.8,Sunday,7,1,24.1,6.8
+2024-07-21,Boys Hostel,13.48,Sunday,7,1,24.1,6.8
+2024-07-21,College Canteen,7.71,Sunday,7,1,24.1,6.8
+2024-07-21,Girls Hostel,10.77,Sunday,7,1,24.1,6.8
+2024-07-21,Library,1.84,Sunday,7,1,24.1,6.8
+2024-07-21,Main Academic Block,5.33,Sunday,7,1,24.1,6.8
+2024-07-21,Parking Area,1.76,Sunday,7,1,24.1,6.8
+2024-07-21,Sports Ground,12.16,Sunday,7,1,24.1,6.8
+2024-07-22,Administrative Block,7.8,Monday,7,0,23.3,3.6
+2024-07-22,Boys Hostel,16.59,Monday,7,0,23.3,3.6
+2024-07-22,College Canteen,24.36,Monday,7,0,23.3,3.6
+2024-07-22,Girls Hostel,13.18,Monday,7,0,23.3,3.6
+2024-07-22,Library,5.08,Monday,7,0,23.3,3.6
+2024-07-22,Main Academic Block,9.73,Monday,7,0,23.3,3.6
+2024-07-22,Parking Area,3.22,Monday,7,0,23.3,3.6
+2024-07-22,Sports Ground,5.43,Monday,7,0,23.3,3.6
+2024-07-23,Administrative Block,5.65,Tuesday,7,0,21.0,4.6
+2024-07-23,Boys Hostel,10.19,Tuesday,7,0,21.0,4.6
+2024-07-23,College Canteen,18.68,Tuesday,7,0,21.0,4.6
+2024-07-23,Girls Hostel,8.49,Tuesday,7,0,21.0,4.6
+2024-07-23,Library,4.86,Tuesday,7,0,21.0,4.6
+2024-07-23,Main Academic Block,12.69,Tuesday,7,0,21.0,4.6
+2024-07-23,Parking Area,4.25,Tuesday,7,0,21.0,4.6
+2024-07-23,Sports Ground,5.72,Tuesday,7,0,21.0,4.6
+2024-07-24,Administrative Block,6.08,Wednesday,7,0,23.8,0.9
+2024-07-24,Boys Hostel,14.82,Wednesday,7,0,23.8,0.9
+2024-07-24,College Canteen,20.77,Wednesday,7,0,23.8,0.9
+2024-07-24,Girls Hostel,10.18,Wednesday,7,0,23.8,0.9
+2024-07-24,Library,4.99,Wednesday,7,0,23.8,0.9
+2024-07-24,Main Academic Block,9.13,Wednesday,7,0,23.8,0.9
+2024-07-24,Parking Area,3.82,Wednesday,7,0,23.8,0.9
+2024-07-24,Sports Ground,7.06,Wednesday,7,0,23.8,0.9
+2024-07-25,Administrative Block,6.04,Thursday,7,0,24.0,1.8
+2024-07-25,Boys Hostel,12.71,Thursday,7,0,24.0,1.8
+2024-07-25,College Canteen,22.85,Thursday,7,0,24.0,1.8
+2024-07-25,Girls Hostel,13.34,Thursday,7,0,24.0,1.8
+2024-07-25,Library,2.81,Thursday,7,0,24.0,1.8
+2024-07-25,Main Academic Block,14.43,Thursday,7,0,24.0,1.8
+2024-07-25,Parking Area,4.0,Thursday,7,0,24.0,1.8
+2024-07-25,Sports Ground,5.92,Thursday,7,0,24.0,1.8
+2024-07-26,Administrative Block,6.28,Friday,7,0,23.1,3.4
+2024-07-26,Boys Hostel,13.67,Friday,7,0,23.1,3.4
+2024-07-26,College Canteen,29.29,Friday,7,0,23.1,3.4
+2024-07-26,Girls Hostel,11.0,Friday,7,0,23.1,3.4
+2024-07-26,Library,6.18,Friday,7,0,23.1,3.4
+2024-07-26,Main Academic Block,12.06,Friday,7,0,23.1,3.4
+2024-07-26,Parking Area,3.77,Friday,7,0,23.1,3.4
+2024-07-26,Sports Ground,5.96,Friday,7,0,23.1,3.4
+2024-07-27,Administrative Block,1.12,Saturday,7,1,23.3,7.1
+2024-07-27,Boys Hostel,13.68,Saturday,7,1,23.3,7.1
+2024-07-27,College Canteen,15.65,Saturday,7,1,23.3,7.1
+2024-07-27,Girls Hostel,7.59,Saturday,7,1,23.3,7.1
+2024-07-27,Library,4.07,Saturday,7,1,23.3,7.1
+2024-07-27,Main Academic Block,3.55,Saturday,7,1,23.3,7.1
+2024-07-27,Parking Area,1.62,Saturday,7,1,23.3,7.1
+2024-07-27,Sports Ground,8.71,Saturday,7,1,23.3,7.1
+2024-07-28,Administrative Block,3.06,Sunday,7,1,23.0,6.5
+2024-07-28,Boys Hostel,9.17,Sunday,7,1,23.0,6.5
+2024-07-28,College Canteen,13.74,Sunday,7,1,23.0,6.5
+2024-07-28,Girls Hostel,12.59,Sunday,7,1,23.0,6.5
+2024-07-28,Library,3.62,Sunday,7,1,23.0,6.5
+2024-07-28,Main Academic Block,3.76,Sunday,7,1,23.0,6.5
+2024-07-28,Parking Area,3.4,Sunday,7,1,23.0,6.5
+2024-07-28,Sports Ground,9.41,Sunday,7,1,23.0,6.5
+2024-07-29,Administrative Block,5.71,Monday,7,0,23.4,3.0
+2024-07-29,Boys Hostel,15.32,Monday,7,0,23.4,3.0
+2024-07-29,College Canteen,27.41,Monday,7,0,23.4,3.0
+2024-07-29,Girls Hostel,11.06,Monday,7,0,23.4,3.0
+2024-07-29,Library,5.99,Monday,7,0,23.4,3.0
+2024-07-29,Main Academic Block,16.09,Monday,7,0,23.4,3.0
+2024-07-29,Parking Area,3.35,Monday,7,0,23.4,3.0
+2024-07-29,Sports Ground,6.74,Monday,7,0,23.4,3.0
+2024-07-30,Administrative Block,7.32,Tuesday,7,0,23.1,2.9
+2024-07-30,Boys Hostel,13.42,Tuesday,7,0,23.1,2.9
+2024-07-30,College Canteen,,Tuesday,7,0,23.1,2.9
+2024-07-30,Girls Hostel,11.48,Tuesday,7,0,23.1,2.9
+2024-07-30,Library,7.02,Tuesday,7,0,23.1,2.9
+2024-07-30,Main Academic Block,12.22,Tuesday,7,0,23.1,2.9
+2024-07-30,Parking Area,3.22,Tuesday,7,0,23.1,2.9
+2024-07-30,Sports Ground,4.45,Tuesday,7,0,23.1,2.9
+2024-07-31,Administrative Block,8.77,Wednesday,7,0,23.9,2.1
+2024-07-31,Boys Hostel,19.39,Wednesday,7,0,23.9,2.1
+2024-07-31,College Canteen,24.04,Wednesday,7,0,23.9,2.1
+2024-07-31,Girls Hostel,10.37,Wednesday,7,0,23.9,2.1
+2024-07-31,Library,6.27,Wednesday,7,0,23.9,2.1
+2024-07-31,Main Academic Block,14.26,Wednesday,7,0,23.9,2.1
+2024-07-31,Parking Area,2.96,Wednesday,7,0,23.9,2.1
+2024-07-31,Sports Ground,2.05,Wednesday,7,0,23.9,2.1
+2024-08-01,Administrative Block,7.44,Thursday,8,0,24.4,4.6
+2024-08-01,Boys Hostel,15.72,Thursday,8,0,24.4,4.6
+2024-08-01,College Canteen,22.98,Thursday,8,0,24.4,4.6
+2024-08-01,Girls Hostel,12.89,Thursday,8,0,24.4,4.6
+2024-08-01,Library,8.98,Thursday,8,0,24.4,4.6
+2024-08-01,Main Academic Block,9.85,Thursday,8,0,24.4,4.6
+2024-08-01,Parking Area,5.13,Thursday,8,0,24.4,4.6
+2024-08-01,Sports Ground,6.37,Thursday,8,0,24.4,4.6
+2024-08-02,Administrative Block,8.57,Friday,8,0,22.5,5.5
+2024-08-02,Boys Hostel,14.12,Friday,8,0,22.5,5.5
+2024-08-02,College Canteen,32.99,Friday,8,0,22.5,5.5
+2024-08-02,Girls Hostel,10.47,Friday,8,0,22.5,5.5
+2024-08-02,Library,7.96,Friday,8,0,22.5,5.5
+2024-08-02,Main Academic Block,14.79,Friday,8,0,22.5,5.5
+2024-08-02,Parking Area,4.27,Friday,8,0,22.5,5.5
+2024-08-02,Sports Ground,5.6,Friday,8,0,22.5,5.5
+2024-08-03,Administrative Block,0.1,Saturday,8,1,21.3,7.5
+2024-08-03,Boys Hostel,11.26,Saturday,8,1,21.3,7.5
+2024-08-03,College Canteen,12.65,Saturday,8,1,21.3,7.5
+2024-08-03,Girls Hostel,14.46,Saturday,8,1,21.3,7.5
+2024-08-03,Library,1.54,Saturday,8,1,21.3,7.5
+2024-08-03,Main Academic Block,3.55,Saturday,8,1,21.3,7.5
+2024-08-03,Parking Area,2.82,Saturday,8,1,21.3,7.5
+2024-08-03,Sports Ground,10.33,Saturday,8,1,21.3,7.5
+2024-08-04,Administrative Block,2.56,Sunday,8,1,23.1,7.7
+2024-08-04,Boys Hostel,14.72,Sunday,8,1,23.1,7.7
+2024-08-04,College Canteen,12.29,Sunday,8,1,23.1,7.7
+2024-08-04,Girls Hostel,6.72,Sunday,8,1,23.1,7.7
+2024-08-04,Library,2.46,Sunday,8,1,23.1,7.7
+2024-08-04,Main Academic Block,1.39,Sunday,8,1,23.1,7.7
+2024-08-04,Parking Area,2.7,Sunday,8,1,23.1,7.7
+2024-08-04,Sports Ground,12.23,Sunday,8,1,23.1,7.7
+2024-08-05,Administrative Block,6.96,Monday,8,0,25.9,6.7
+2024-08-05,Boys Hostel,15.55,Monday,8,0,25.9,6.7
+2024-08-05,College Canteen,25.46,Monday,8,0,25.9,6.7
+2024-08-05,Girls Hostel,12.68,Monday,8,0,25.9,6.7
+2024-08-05,Library,9.14,Monday,8,0,25.9,6.7
+2024-08-05,Main Academic Block,9.89,Monday,8,0,25.9,6.7
+2024-08-05,Parking Area,4.38,Monday,8,0,25.9,6.7
+2024-08-05,Sports Ground,19.56,Monday,8,0,25.9,6.7
+2024-08-06,Administrative Block,8.57,Tuesday,8,0,22.8,3.7
+2024-08-06,Boys Hostel,15.67,Tuesday,8,0,22.8,3.7
+2024-08-06,College Canteen,21.89,Tuesday,8,0,22.8,3.7
+2024-08-06,Girls Hostel,12.09,Tuesday,8,0,22.8,3.7
+2024-08-06,Library,5.19,Tuesday,8,0,22.8,3.7
+2024-08-06,Main Academic Block,11.01,Tuesday,8,0,22.8,3.7
+2024-08-06,Parking Area,,Tuesday,8,0,22.8,3.7
+2024-08-06,Sports Ground,0.73,Tuesday,8,0,22.8,3.7
+2024-08-07,Administrative Block,8.8,Wednesday,8,0,25.1,0.9
+2024-08-07,Boys Hostel,13.46,Wednesday,8,0,25.1,0.9
+2024-08-07,College Canteen,66.52,Wednesday,8,0,25.1,0.9
+2024-08-07,Girls Hostel,10.21,Wednesday,8,0,25.1,0.9
+2024-08-07,Library,4.36,Wednesday,8,0,25.1,0.9
+2024-08-07,Main Academic Block,11.36,Wednesday,8,0,25.1,0.9
+2024-08-07,Parking Area,6.15,Wednesday,8,0,25.1,0.9
+2024-08-07,Sports Ground,7.18,Wednesday,8,0,25.1,0.9
+2024-08-08,Administrative Block,7.73,Thursday,8,0,24.4,2.6
+2024-08-08,Boys Hostel,17.18,Thursday,8,0,24.4,2.6
+2024-08-08,College Canteen,20.16,Thursday,8,0,24.4,2.6
+2024-08-08,Girls Hostel,12.12,Thursday,8,0,24.4,2.6
+2024-08-08,Library,4.58,Thursday,8,0,24.4,2.6
+2024-08-08,Main Academic Block,13.08,Thursday,8,0,24.4,2.6
+2024-08-08,Parking Area,4.03,Thursday,8,0,24.4,2.6
+2024-08-08,Sports Ground,6.78,Thursday,8,0,24.4,2.6
+2024-08-09,Administrative Block,6.91,Friday,8,0,23.0,6.8
+2024-08-09,Boys Hostel,14.63,Friday,8,0,23.0,6.8
+2024-08-09,College Canteen,22.62,Friday,8,0,23.0,6.8
+2024-08-09,Girls Hostel,13.37,Friday,8,0,23.0,6.8
+2024-08-09,Library,6.76,Friday,8,0,23.0,6.8
+2024-08-09,Main Academic Block,13.33,Friday,8,0,23.0,6.8
+2024-08-09,Parking Area,3.15,Friday,8,0,23.0,6.8
+2024-08-09,Sports Ground,7.16,Friday,8,0,23.0,6.8
+2024-08-10,Administrative Block,3.86,Saturday,8,1,22.8,6.6
+2024-08-10,Boys Hostel,16.92,Saturday,8,1,22.8,6.6
+2024-08-10,College Canteen,10.73,Saturday,8,1,22.8,6.6
+2024-08-10,Girls Hostel,9.83,Saturday,8,1,22.8,6.6
+2024-08-10,Library,0.88,Saturday,8,1,22.8,6.6
+2024-08-10,Main Academic Block,1.58,Saturday,8,1,22.8,6.6
+2024-08-10,Parking Area,4.5,Saturday,8,1,22.8,6.6
+2024-08-10,Sports Ground,8.9,Saturday,8,1,22.8,6.6
+2024-08-11,Administrative Block,1.58,Sunday,8,1,23.8,4.5
+2024-08-11,Boys Hostel,18.16,Sunday,8,1,23.8,4.5
+2024-08-11,College Canteen,11.29,Sunday,8,1,23.8,4.5
+2024-08-11,Girls Hostel,12.9,Sunday,8,1,23.8,4.5
+2024-08-11,Library,2.7,Sunday,8,1,23.8,4.5
+2024-08-11,Main Academic Block,5.2,Sunday,8,1,23.8,4.5
+2024-08-11,Parking Area,2.9,Sunday,8,1,23.8,4.5
+2024-08-11,Sports Ground,12.0,Sunday,8,1,23.8,4.5
+2024-08-12,Administrative Block,6.14,Monday,8,0,23.9,1.5
+2024-08-12,Boys Hostel,14.94,Monday,8,0,23.9,1.5
+2024-08-12,College Canteen,21.68,Monday,8,0,23.9,1.5
+2024-08-12,Girls Hostel,12.69,Monday,8,0,23.9,1.5
+2024-08-12,Library,6.26,Monday,8,0,23.9,1.5
+2024-08-12,Main Academic Block,13.59,Monday,8,0,23.9,1.5
+2024-08-12,Parking Area,4.75,Monday,8,0,23.9,1.5
+2024-08-12,Sports Ground,4.53,Monday,8,0,23.9,1.5
+2024-08-13,Administrative Block,8.47,Tuesday,8,0,23.8,2.9
+2024-08-13,Boys Hostel,16.58,Tuesday,8,0,23.8,2.9
+2024-08-13,College Canteen,23.43,Tuesday,8,0,23.8,2.9
+2024-08-13,Girls Hostel,13.21,Tuesday,8,0,23.8,2.9
+2024-08-13,Library,7.28,Tuesday,8,0,23.8,2.9
+2024-08-13,Main Academic Block,8.69,Tuesday,8,0,23.8,2.9
+2024-08-13,Parking Area,5.38,Tuesday,8,0,23.8,2.9
+2024-08-13,Sports Ground,8.5,Tuesday,8,0,23.8,2.9
+2024-08-14,Administrative Block,5.32,Wednesday,8,0,21.1,2.3
+2024-08-14,Boys Hostel,13.59,Wednesday,8,0,21.1,2.3
+2024-08-14,College Canteen,19.81,Wednesday,8,0,21.1,2.3
+2024-08-14,Girls Hostel,13.06,Wednesday,8,0,21.1,2.3
+2024-08-14,Library,6.67,Wednesday,8,0,21.1,2.3
+2024-08-14,Main Academic Block,12.15,Wednesday,8,0,21.1,2.3
+2024-08-14,Parking Area,13.4,Wednesday,8,0,21.1,2.3
+2024-08-14,Sports Ground,4.4,Wednesday,8,0,21.1,2.3
+2024-08-15,Administrative Block,8.06,Thursday,8,0,22.3,2.2
+2024-08-15,Boys Hostel,21.98,Thursday,8,0,22.3,2.2
+2024-08-15,College Canteen,18.58,Thursday,8,0,22.3,2.2
+2024-08-15,Girls Hostel,13.74,Thursday,8,0,22.3,2.2
+2024-08-15,Library,4.91,Thursday,8,0,22.3,2.2
+2024-08-15,Main Academic Block,14.21,Thursday,8,0,22.3,2.2
+2024-08-15,Parking Area,4.58,Thursday,8,0,22.3,2.2
+2024-08-15,Sports Ground,3.95,Thursday,8,0,22.3,2.2
+2024-08-16,Administrative Block,21.75,Friday,8,0,22.8,4.9
+2024-08-16,Boys Hostel,13.64,Friday,8,0,22.8,4.9
+2024-08-16,College Canteen,35.36,Friday,8,0,22.8,4.9
+2024-08-16,Girls Hostel,12.57,Friday,8,0,22.8,4.9
+2024-08-16,Library,7.43,Friday,8,0,22.8,4.9
+2024-08-16,Main Academic Block,11.91,Friday,8,0,22.8,4.9
+2024-08-16,Parking Area,6.17,Friday,8,0,22.8,4.9
+2024-08-16,Sports Ground,4.37,Friday,8,0,22.8,4.9
+2024-08-17,Administrative Block,21.09,Saturday,8,1,24.4,3.6
+2024-08-17,Boys Hostel,11.47,Saturday,8,1,24.4,3.6
+2024-08-17,College Canteen,15.41,Saturday,8,1,24.4,3.6
+2024-08-17,Girls Hostel,11.05,Saturday,8,1,24.4,3.6
+2024-08-17,Library,3.5,Saturday,8,1,24.4,3.6
+2024-08-17,Main Academic Block,6.35,Saturday,8,1,24.4,3.6
+2024-08-17,Parking Area,2.5,Saturday,8,1,24.4,3.6
+2024-08-17,Sports Ground,12.52,Saturday,8,1,24.4,3.6
+2024-08-18,Administrative Block,0.1,Sunday,8,1,23.7,2.2
+2024-08-18,Boys Hostel,18.1,Sunday,8,1,23.7,2.2
+2024-08-18,College Canteen,14.53,Sunday,8,1,23.7,2.2
+2024-08-18,Girls Hostel,14.48,Sunday,8,1,23.7,2.2
+2024-08-18,Library,3.42,Sunday,8,1,23.7,2.2
+2024-08-18,Main Academic Block,5.62,Sunday,8,1,23.7,2.2
+2024-08-18,Parking Area,3.21,Sunday,8,1,23.7,2.2
+2024-08-18,Sports Ground,12.52,Sunday,8,1,23.7,2.2
+2024-08-19,Administrative Block,7.19,Monday,8,0,24.1,5.0
+2024-08-19,Boys Hostel,18.03,Monday,8,0,24.1,5.0
+2024-08-19,College Canteen,27.35,Monday,8,0,24.1,5.0
+2024-08-19,Girls Hostel,,Monday,8,0,24.1,5.0
+2024-08-19,Library,4.75,Monday,8,0,24.1,5.0
+2024-08-19,Main Academic Block,9.55,Monday,8,0,24.1,5.0
+2024-08-19,Parking Area,5.08,Monday,8,0,24.1,5.0
+2024-08-19,Sports Ground,5.55,Monday,8,0,24.1,5.0
+2024-08-20,Administrative Block,5.99,Tuesday,8,0,24.7,3.7
+2024-08-20,Boys Hostel,14.63,Tuesday,8,0,24.7,3.7
+2024-08-20,College Canteen,22.34,Tuesday,8,0,24.7,3.7
+2024-08-20,Girls Hostel,13.14,Tuesday,8,0,24.7,3.7
+2024-08-20,Library,5.53,Tuesday,8,0,24.7,3.7
+2024-08-20,Main Academic Block,11.18,Tuesday,8,0,24.7,3.7
+2024-08-20,Parking Area,3.92,Tuesday,8,0,24.7,3.7
+2024-08-20,Sports Ground,7.76,Tuesday,8,0,24.7,3.7
+2024-08-21,Administrative Block,8.54,Wednesday,8,0,23.3,3.9
+2024-08-21,Boys Hostel,11.69,Wednesday,8,0,23.3,3.9
+2024-08-21,College Canteen,27.06,Wednesday,8,0,23.3,3.9
+2024-08-21,Girls Hostel,13.24,Wednesday,8,0,23.3,3.9
+2024-08-21,Library,7.29,Wednesday,8,0,23.3,3.9
+2024-08-21,Main Academic Block,12.49,Wednesday,8,0,23.3,3.9
+2024-08-21,Parking Area,5.29,Wednesday,8,0,23.3,3.9
+2024-08-21,Sports Ground,5.65,Wednesday,8,0,23.3,3.9
+2024-08-22,Administrative Block,6.78,Thursday,8,0,22.8,7.3
+2024-08-22,Boys Hostel,19.03,Thursday,8,0,22.8,7.3
+2024-08-22,College Canteen,30.05,Thursday,8,0,22.8,7.3
+2024-08-22,Girls Hostel,16.13,Thursday,8,0,22.8,7.3
+2024-08-22,Library,5.52,Thursday,8,0,22.8,7.3
+2024-08-22,Main Academic Block,11.37,Thursday,8,0,22.8,7.3
+2024-08-22,Parking Area,3.88,Thursday,8,0,22.8,7.3
+2024-08-22,Sports Ground,4.74,Thursday,8,0,22.8,7.3
+2024-08-23,Administrative Block,6.87,Friday,8,0,21.8,3.0
+2024-08-23,Boys Hostel,15.99,Friday,8,0,21.8,3.0
+2024-08-23,College Canteen,22.89,Friday,8,0,21.8,3.0
+2024-08-23,Girls Hostel,16.06,Friday,8,0,21.8,3.0
+2024-08-23,Library,6.01,Friday,8,0,21.8,3.0
+2024-08-23,Main Academic Block,10.56,Friday,8,0,21.8,3.0
+2024-08-23,Parking Area,3.4,Friday,8,0,21.8,3.0
+2024-08-23,Sports Ground,7.27,Friday,8,0,21.8,3.0
+2024-08-24,Administrative Block,0.96,Saturday,8,1,23.4,5.9
+2024-08-24,Boys Hostel,16.63,Saturday,8,1,23.4,5.9
+2024-08-24,College Canteen,9.27,Saturday,8,1,23.4,5.9
+2024-08-24,Girls Hostel,13.29,Saturday,8,1,23.4,5.9
+2024-08-24,Library,2.95,Saturday,8,1,23.4,5.9
+2024-08-24,Main Academic Block,5.16,Saturday,8,1,23.4,5.9
+2024-08-24,Parking Area,5.21,Saturday,8,1,23.4,5.9
+2024-08-24,Sports Ground,11.5,Saturday,8,1,23.4,5.9
+2024-08-25,Administrative Block,2.47,Sunday,8,1,22.7,3.6
+2024-08-25,Boys Hostel,13.97,Sunday,8,1,22.7,3.6
+2024-08-25,College Canteen,10.97,Sunday,8,1,22.7,3.6
+2024-08-25,Girls Hostel,10.82,Sunday,8,1,22.7,3.6
+2024-08-25,Library,4.45,Sunday,8,1,22.7,3.6
+2024-08-25,Main Academic Block,6.78,Sunday,8,1,22.7,3.6
+2024-08-25,Parking Area,3.22,Sunday,8,1,22.7,3.6
+2024-08-25,Sports Ground,11.66,Sunday,8,1,22.7,3.6
+2024-08-26,Administrative Block,9.76,Monday,8,0,23.8,1.9
+2024-08-26,Boys Hostel,14.43,Monday,8,0,23.8,1.9
+2024-08-26,College Canteen,31.82,Monday,8,0,23.8,1.9
+2024-08-26,Girls Hostel,13.28,Monday,8,0,23.8,1.9
+2024-08-26,Library,5.31,Monday,8,0,23.8,1.9
+2024-08-26,Main Academic Block,15.69,Monday,8,0,23.8,1.9
+2024-08-26,Parking Area,4.73,Monday,8,0,23.8,1.9
+2024-08-26,Sports Ground,6.69,Monday,8,0,23.8,1.9
+2024-08-27,Administrative Block,8.69,Tuesday,8,0,23.3,3.2
+2024-08-27,Boys Hostel,19.89,Tuesday,8,0,23.3,3.2
+2024-08-27,College Canteen,17.17,Tuesday,8,0,23.3,3.2
+2024-08-27,Girls Hostel,,Tuesday,8,0,23.3,3.2
+2024-08-27,Library,6.01,Tuesday,8,0,23.3,3.2
+2024-08-27,Main Academic Block,10.64,Tuesday,8,0,23.3,3.2
+2024-08-27,Parking Area,4.62,Tuesday,8,0,23.3,3.2
+2024-08-27,Sports Ground,5.47,Tuesday,8,0,23.3,3.2
+2024-08-28,Administrative Block,,Wednesday,8,0,26.8,3.7
+2024-08-28,Boys Hostel,20.02,Wednesday,8,0,26.8,3.7
+2024-08-28,College Canteen,20.29,Wednesday,8,0,26.8,3.7
+2024-08-28,Girls Hostel,13.93,Wednesday,8,0,26.8,3.7
+2024-08-28,Library,6.87,Wednesday,8,0,26.8,3.7
+2024-08-28,Main Academic Block,14.19,Wednesday,8,0,26.8,3.7
+2024-08-28,Parking Area,4.04,Wednesday,8,0,26.8,3.7
+2024-08-28,Sports Ground,6.56,Wednesday,8,0,26.8,3.7
+2024-08-29,Administrative Block,6.09,Thursday,8,0,24.6,5.6
+2024-08-29,Boys Hostel,17.02,Thursday,8,0,24.6,5.6
+2024-08-29,College Canteen,25.73,Thursday,8,0,24.6,5.6
+2024-08-29,Girls Hostel,12.28,Thursday,8,0,24.6,5.6
+2024-08-29,Library,7.71,Thursday,8,0,24.6,5.6
+2024-08-29,Main Academic Block,14.44,Thursday,8,0,24.6,5.6
+2024-08-29,Parking Area,4.55,Thursday,8,0,24.6,5.6
+2024-08-29,Sports Ground,,Thursday,8,0,24.6,5.6
+2024-08-30,Administrative Block,9.96,Friday,8,0,24.0,3.9
+2024-08-30,Boys Hostel,15.52,Friday,8,0,24.0,3.9
+2024-08-30,College Canteen,26.5,Friday,8,0,24.0,3.9
+2024-08-30,Girls Hostel,9.66,Friday,8,0,24.0,3.9
+2024-08-30,Library,6.28,Friday,8,0,24.0,3.9
+2024-08-30,Main Academic Block,14.66,Friday,8,0,24.0,3.9
+2024-08-30,Parking Area,5.15,Friday,8,0,24.0,3.9
+2024-08-30,Sports Ground,6.66,Friday,8,0,24.0,3.9
+2024-08-31,Administrative Block,1.9,Saturday,8,1,23.1,5.1
+2024-08-31,Boys Hostel,47.59,Saturday,8,1,23.1,5.1
+2024-08-31,College Canteen,14.07,Saturday,8,1,23.1,5.1
+2024-08-31,Girls Hostel,13.99,Saturday,8,1,23.1,5.1
+2024-08-31,Library,2.64,Saturday,8,1,23.1,5.1
+2024-08-31,Main Academic Block,7.55,Saturday,8,1,23.1,5.1
+2024-08-31,Parking Area,2.94,Saturday,8,1,23.1,5.1
+2024-08-31,Sports Ground,,Saturday,8,1,23.1,5.1
+2024-09-01,Administrative Block,1.53,Sunday,9,1,25.6,4.4
+2024-09-01,Boys Hostel,11.31,Sunday,9,1,25.6,4.4
+2024-09-01,College Canteen,13.43,Sunday,9,1,25.6,4.4
+2024-09-01,Girls Hostel,11.19,Sunday,9,1,25.6,4.4
+2024-09-01,Library,4.13,Sunday,9,1,25.6,4.4
+2024-09-01,Main Academic Block,2.92,Sunday,9,1,25.6,4.4
+2024-09-01,Parking Area,14.78,Sunday,9,1,25.6,4.4
+2024-09-01,Sports Ground,15.24,Sunday,9,1,25.6,4.4
+2024-09-02,Administrative Block,6.29,Monday,9,0,23.2,10.7
+2024-09-02,Boys Hostel,13.86,Monday,9,0,23.2,10.7
+2024-09-02,College Canteen,20.85,Monday,9,0,23.2,10.7
+2024-09-02,Girls Hostel,10.17,Monday,9,0,23.2,10.7
+2024-09-02,Library,6.47,Monday,9,0,23.2,10.7
+2024-09-02,Main Academic Block,7.48,Monday,9,0,23.2,10.7
+2024-09-02,Parking Area,5.03,Monday,9,0,23.2,10.7
+2024-09-02,Sports Ground,5.84,Monday,9,0,23.2,10.7
+2024-09-03,Administrative Block,7.34,Tuesday,9,0,22.1,8.6
+2024-09-03,Boys Hostel,12.44,Tuesday,9,0,22.1,8.6
+2024-09-03,College Canteen,23.88,Tuesday,9,0,22.1,8.6
+2024-09-03,Girls Hostel,9.06,Tuesday,9,0,22.1,8.6
+2024-09-03,Library,8.16,Tuesday,9,0,22.1,8.6
+2024-09-03,Main Academic Block,11.68,Tuesday,9,0,22.1,8.6
+2024-09-03,Parking Area,3.63,Tuesday,9,0,22.1,8.6
+2024-09-03,Sports Ground,5.32,Tuesday,9,0,22.1,8.6
+2024-09-04,Administrative Block,7.6,Wednesday,9,0,23.6,7.4
+2024-09-04,Boys Hostel,17.91,Wednesday,9,0,23.6,7.4
+2024-09-04,College Canteen,17.22,Wednesday,9,0,23.6,7.4
+2024-09-04,Girls Hostel,13.17,Wednesday,9,0,23.6,7.4
+2024-09-04,Library,5.84,Wednesday,9,0,23.6,7.4
+2024-09-04,Main Academic Block,14.77,Wednesday,9,0,23.6,7.4
+2024-09-04,Parking Area,4.78,Wednesday,9,0,23.6,7.4
+2024-09-04,Sports Ground,6.43,Wednesday,9,0,23.6,7.4
+2024-09-05,Administrative Block,5.16,Thursday,9,0,25.0,9.5
+2024-09-05,Boys Hostel,18.72,Thursday,9,0,25.0,9.5
+2024-09-05,College Canteen,62.57,Thursday,9,0,25.0,9.5
+2024-09-05,Girls Hostel,10.93,Thursday,9,0,25.0,9.5
+2024-09-05,Library,5.83,Thursday,9,0,25.0,9.5
+2024-09-05,Main Academic Block,13.3,Thursday,9,0,25.0,9.5
+2024-09-05,Parking Area,6.12,Thursday,9,0,25.0,9.5
+2024-09-05,Sports Ground,5.33,Thursday,9,0,25.0,9.5
+2024-09-06,Administrative Block,8.01,Friday,9,0,24.2,5.2
+2024-09-06,Boys Hostel,10.4,Friday,9,0,24.2,5.2
+2024-09-06,College Canteen,28.86,Friday,9,0,24.2,5.2
+2024-09-06,Girls Hostel,11.42,Friday,9,0,24.2,5.2
+2024-09-06,Library,5.4,Friday,9,0,24.2,5.2
+2024-09-06,Main Academic Block,10.57,Friday,9,0,24.2,5.2
+2024-09-06,Parking Area,1.9,Friday,9,0,24.2,5.2
+2024-09-06,Sports Ground,2.55,Friday,9,0,24.2,5.2
+2024-09-07,Administrative Block,1.65,Saturday,9,1,25.2,7.6
+2024-09-07,Boys Hostel,12.22,Saturday,9,1,25.2,7.6
+2024-09-07,College Canteen,,Saturday,9,1,25.2,7.6
+2024-09-07,Girls Hostel,15.73,Saturday,9,1,25.2,7.6
+2024-09-07,Library,2.7,Saturday,9,1,25.2,7.6
+2024-09-07,Main Academic Block,4.22,Saturday,9,1,25.2,7.6
+2024-09-07,Parking Area,3.58,Saturday,9,1,25.2,7.6
+2024-09-07,Sports Ground,12.02,Saturday,9,1,25.2,7.6
+2024-09-08,Administrative Block,2.36,Sunday,9,1,24.3,2.2
+2024-09-08,Boys Hostel,14.42,Sunday,9,1,24.3,2.2
+2024-09-08,College Canteen,12.09,Sunday,9,1,24.3,2.2
+2024-09-08,Girls Hostel,16.37,Sunday,9,1,24.3,2.2
+2024-09-08,Library,1.5,Sunday,9,1,24.3,2.2
+2024-09-08,Main Academic Block,2.96,Sunday,9,1,24.3,2.2
+2024-09-08,Parking Area,3.34,Sunday,9,1,24.3,2.2
+2024-09-08,Sports Ground,11.39,Sunday,9,1,24.3,2.2
+2024-09-09,Administrative Block,6.32,Monday,9,0,26.1,8.7
+2024-09-09,Boys Hostel,16.1,Monday,9,0,26.1,8.7
+2024-09-09,College Canteen,26.13,Monday,9,0,26.1,8.7
+2024-09-09,Girls Hostel,14.39,Monday,9,0,26.1,8.7
+2024-09-09,Library,,Monday,9,0,26.1,8.7
+2024-09-09,Main Academic Block,10.59,Monday,9,0,26.1,8.7
+2024-09-09,Parking Area,4.96,Monday,9,0,26.1,8.7
+2024-09-09,Sports Ground,7.29,Monday,9,0,26.1,8.7
+2024-09-10,Administrative Block,7.57,Tuesday,9,0,26.0,7.1
+2024-09-10,Boys Hostel,15.61,Tuesday,9,0,26.0,7.1
+2024-09-10,College Canteen,28.86,Tuesday,9,0,26.0,7.1
+2024-09-10,Girls Hostel,10.99,Tuesday,9,0,26.0,7.1
+2024-09-10,Library,8.02,Tuesday,9,0,26.0,7.1
+2024-09-10,Main Academic Block,10.5,Tuesday,9,0,26.0,7.1
+2024-09-10,Parking Area,,Tuesday,9,0,26.0,7.1
+2024-09-10,Sports Ground,4.82,Tuesday,9,0,26.0,7.1
+2024-09-11,Administrative Block,5.69,Wednesday,9,0,24.8,5.4
+2024-09-11,Boys Hostel,16.21,Wednesday,9,0,24.8,5.4
+2024-09-11,College Canteen,21.51,Wednesday,9,0,24.8,5.4
+2024-09-11,Girls Hostel,12.5,Wednesday,9,0,24.8,5.4
+2024-09-11,Library,8.01,Wednesday,9,0,24.8,5.4
+2024-09-11,Main Academic Block,16.16,Wednesday,9,0,24.8,5.4
+2024-09-11,Parking Area,4.44,Wednesday,9,0,24.8,5.4
+2024-09-11,Sports Ground,6.5,Wednesday,9,0,24.8,5.4
+2024-09-12,Administrative Block,23.41,Thursday,9,0,23.6,3.1
+2024-09-12,Boys Hostel,44.9,Thursday,9,0,23.6,3.1
+2024-09-12,College Canteen,23.0,Thursday,9,0,23.6,3.1
+2024-09-12,Girls Hostel,9.72,Thursday,9,0,23.6,3.1
+2024-09-12,Library,5.36,Thursday,9,0,23.6,3.1
+2024-09-12,Main Academic Block,13.17,Thursday,9,0,23.6,3.1
+2024-09-12,Parking Area,2.86,Thursday,9,0,23.6,3.1
+2024-09-12,Sports Ground,5.8,Thursday,9,0,23.6,3.1
+2024-09-13,Administrative Block,8.81,Friday,9,0,26.5,5.7
+2024-09-13,Boys Hostel,17.33,Friday,9,0,26.5,5.7
+2024-09-13,College Canteen,29.7,Friday,9,0,26.5,5.7
+2024-09-13,Girls Hostel,13.86,Friday,9,0,26.5,5.7
+2024-09-13,Library,5.73,Friday,9,0,26.5,5.7
+2024-09-13,Main Academic Block,,Friday,9,0,26.5,5.7
+2024-09-13,Parking Area,2.74,Friday,9,0,26.5,5.7
+2024-09-13,Sports Ground,8.06,Friday,9,0,26.5,5.7
+2024-09-14,Administrative Block,1.14,Saturday,9,1,23.1,7.5
+2024-09-14,Boys Hostel,13.44,Saturday,9,1,23.1,7.5
+2024-09-14,College Canteen,14.69,Saturday,9,1,23.1,7.5
+2024-09-14,Girls Hostel,12.36,Saturday,9,1,23.1,7.5
+2024-09-14,Library,2.04,Saturday,9,1,23.1,7.5
+2024-09-14,Main Academic Block,4.84,Saturday,9,1,23.1,7.5
+2024-09-14,Parking Area,3.87,Saturday,9,1,23.1,7.5
+2024-09-14,Sports Ground,13.4,Saturday,9,1,23.1,7.5
+2024-09-15,Administrative Block,2.07,Sunday,9,1,25.2,0.5
+2024-09-15,Boys Hostel,12.32,Sunday,9,1,25.2,0.5
+2024-09-15,College Canteen,16.98,Sunday,9,1,25.2,0.5
+2024-09-15,Girls Hostel,9.57,Sunday,9,1,25.2,0.5
+2024-09-15,Library,2.27,Sunday,9,1,25.2,0.5
+2024-09-15,Main Academic Block,0.84,Sunday,9,1,25.2,0.5
+2024-09-15,Parking Area,3.86,Sunday,9,1,25.2,0.5
+2024-09-15,Sports Ground,11.58,Sunday,9,1,25.2,0.5
+2024-09-16,Administrative Block,8.13,Monday,9,0,23.9,7.7
+2024-09-16,Boys Hostel,13.89,Monday,9,0,23.9,7.7
+2024-09-16,College Canteen,,Monday,9,0,23.9,7.7
+2024-09-16,Girls Hostel,9.0,Monday,9,0,23.9,7.7
+2024-09-16,Library,7.14,Monday,9,0,23.9,7.7
+2024-09-16,Main Academic Block,9.31,Monday,9,0,23.9,7.7
+2024-09-16,Parking Area,3.89,Monday,9,0,23.9,7.7
+2024-09-16,Sports Ground,8.1,Monday,9,0,23.9,7.7
+2024-09-17,Administrative Block,6.76,Tuesday,9,0,23.5,5.9
+2024-09-17,Boys Hostel,16.2,Tuesday,9,0,23.5,5.9
+2024-09-17,College Canteen,20.47,Tuesday,9,0,23.5,5.9
+2024-09-17,Girls Hostel,14.69,Tuesday,9,0,23.5,5.9
+2024-09-17,Library,6.4,Tuesday,9,0,23.5,5.9
+2024-09-17,Main Academic Block,16.03,Tuesday,9,0,23.5,5.9
+2024-09-17,Parking Area,4.56,Tuesday,9,0,23.5,5.9
+2024-09-17,Sports Ground,4.93,Tuesday,9,0,23.5,5.9
+2024-09-18,Administrative Block,7.47,Wednesday,9,0,23.9,6.6
+2024-09-18,Boys Hostel,14.92,Wednesday,9,0,23.9,6.6
+2024-09-18,College Canteen,24.15,Wednesday,9,0,23.9,6.6
+2024-09-18,Girls Hostel,12.59,Wednesday,9,0,23.9,6.6
+2024-09-18,Library,6.82,Wednesday,9,0,23.9,6.6
+2024-09-18,Main Academic Block,11.98,Wednesday,9,0,23.9,6.6
+2024-09-18,Parking Area,2.32,Wednesday,9,0,23.9,6.6
+2024-09-18,Sports Ground,7.05,Wednesday,9,0,23.9,6.6
+2024-09-19,Administrative Block,9.51,Thursday,9,0,25.5,0.4
+2024-09-19,Boys Hostel,12.52,Thursday,9,0,25.5,0.4
+2024-09-19,College Canteen,28.91,Thursday,9,0,25.5,0.4
+2024-09-19,Girls Hostel,13.77,Thursday,9,0,25.5,0.4
+2024-09-19,Library,7.27,Thursday,9,0,25.5,0.4
+2024-09-19,Main Academic Block,11.6,Thursday,9,0,25.5,0.4
+2024-09-19,Parking Area,3.27,Thursday,9,0,25.5,0.4
+2024-09-19,Sports Ground,4.28,Thursday,9,0,25.5,0.4
+2024-09-20,Administrative Block,8.39,Friday,9,0,23.7,7.1
+2024-09-20,Boys Hostel,16.03,Friday,9,0,23.7,7.1
+2024-09-20,College Canteen,28.97,Friday,9,0,23.7,7.1
+2024-09-20,Girls Hostel,17.71,Friday,9,0,23.7,7.1
+2024-09-20,Library,6.12,Friday,9,0,23.7,7.1
+2024-09-20,Main Academic Block,12.87,Friday,9,0,23.7,7.1
+2024-09-20,Parking Area,4.26,Friday,9,0,23.7,7.1
+2024-09-20,Sports Ground,,Friday,9,0,23.7,7.1
+2024-09-21,Administrative Block,2.05,Saturday,9,1,25.7,9.2
+2024-09-21,Boys Hostel,12.25,Saturday,9,1,25.7,9.2
+2024-09-21,College Canteen,15.2,Saturday,9,1,25.7,9.2
+2024-09-21,Girls Hostel,13.09,Saturday,9,1,25.7,9.2
+2024-09-21,Library,4.66,Saturday,9,1,25.7,9.2
+2024-09-21,Main Academic Block,2.03,Saturday,9,1,25.7,9.2
+2024-09-21,Parking Area,1.95,Saturday,9,1,25.7,9.2
+2024-09-21,Sports Ground,12.3,Saturday,9,1,25.7,9.2
+2024-09-22,Administrative Block,,Sunday,9,1,24.5,7.6
+2024-09-22,Boys Hostel,17.53,Sunday,9,1,24.5,7.6
+2024-09-22,College Canteen,18.61,Sunday,9,1,24.5,7.6
+2024-09-22,Girls Hostel,15.04,Sunday,9,1,24.5,7.6
+2024-09-22,Library,2.41,Sunday,9,1,24.5,7.6
+2024-09-22,Main Academic Block,5.23,Sunday,9,1,24.5,7.6
+2024-09-22,Parking Area,1.47,Sunday,9,1,24.5,7.6
+2024-09-22,Sports Ground,13.5,Sunday,9,1,24.5,7.6
+2024-09-23,Administrative Block,5.92,Monday,9,0,23.6,9.6
+2024-09-23,Boys Hostel,15.16,Monday,9,0,23.6,9.6
+2024-09-23,College Canteen,25.39,Monday,9,0,23.6,9.6
+2024-09-23,Girls Hostel,10.01,Monday,9,0,23.6,9.6
+2024-09-23,Library,5.73,Monday,9,0,23.6,9.6
+2024-09-23,Main Academic Block,12.13,Monday,9,0,23.6,9.6
+2024-09-23,Parking Area,2.88,Monday,9,0,23.6,9.6
+2024-09-23,Sports Ground,14.66,Monday,9,0,23.6,9.6
+2024-09-24,Administrative Block,6.6,Tuesday,9,0,22.5,2.0
+2024-09-24,Boys Hostel,17.64,Tuesday,9,0,22.5,2.0
+2024-09-24,College Canteen,19.36,Tuesday,9,0,22.5,2.0
+2024-09-24,Girls Hostel,10.91,Tuesday,9,0,22.5,2.0
+2024-09-24,Library,7.91,Tuesday,9,0,22.5,2.0
+2024-09-24,Main Academic Block,9.23,Tuesday,9,0,22.5,2.0
+2024-09-24,Parking Area,6.57,Tuesday,9,0,22.5,2.0
+2024-09-24,Sports Ground,7.17,Tuesday,9,0,22.5,2.0
+2024-09-25,Administrative Block,8.13,Wednesday,9,0,20.3,11.6
+2024-09-25,Boys Hostel,21.22,Wednesday,9,0,20.3,11.6
+2024-09-25,College Canteen,16.74,Wednesday,9,0,20.3,11.6
+2024-09-25,Girls Hostel,15.47,Wednesday,9,0,20.3,11.6
+2024-09-25,Library,7.17,Wednesday,9,0,20.3,11.6
+2024-09-25,Main Academic Block,8.59,Wednesday,9,0,20.3,11.6
+2024-09-25,Parking Area,4.88,Wednesday,9,0,20.3,11.6
+2024-09-25,Sports Ground,6.47,Wednesday,9,0,20.3,11.6
+2024-09-26,Administrative Block,5.59,Thursday,9,0,25.1,7.3
+2024-09-26,Boys Hostel,14.42,Thursday,9,0,25.1,7.3
+2024-09-26,College Canteen,21.96,Thursday,9,0,25.1,7.3
+2024-09-26,Girls Hostel,8.7,Thursday,9,0,25.1,7.3
+2024-09-26,Library,5.04,Thursday,9,0,25.1,7.3
+2024-09-26,Main Academic Block,11.75,Thursday,9,0,25.1,7.3
+2024-09-26,Parking Area,4.22,Thursday,9,0,25.1,7.3
+2024-09-26,Sports Ground,3.62,Thursday,9,0,25.1,7.3
+2024-09-27,Administrative Block,5.76,Friday,9,0,24.3,9.7
+2024-09-27,Boys Hostel,17.47,Friday,9,0,24.3,9.7
+2024-09-27,College Canteen,29.13,Friday,9,0,24.3,9.7
+2024-09-27,Girls Hostel,10.26,Friday,9,0,24.3,9.7
+2024-09-27,Library,4.75,Friday,9,0,24.3,9.7
+2024-09-27,Main Academic Block,8.74,Friday,9,0,24.3,9.7
+2024-09-27,Parking Area,4.1,Friday,9,0,24.3,9.7
+2024-09-27,Sports Ground,6.39,Friday,9,0,24.3,9.7
+2024-09-28,Administrative Block,20.22,Saturday,9,1,24.2,3.8
+2024-09-28,Boys Hostel,16.22,Saturday,9,1,24.2,3.8
+2024-09-28,College Canteen,10.86,Saturday,9,1,24.2,3.8
+2024-09-28,Girls Hostel,12.38,Saturday,9,1,24.2,3.8
+2024-09-28,Library,0.79,Saturday,9,1,24.2,3.8
+2024-09-28,Main Academic Block,4.96,Saturday,9,1,24.2,3.8
+2024-09-28,Parking Area,3.25,Saturday,9,1,24.2,3.8
+2024-09-28,Sports Ground,12.82,Saturday,9,1,24.2,3.8
+2024-09-29,Administrative Block,3.89,Sunday,9,1,24.2,5.7
+2024-09-29,Boys Hostel,15.22,Sunday,9,1,24.2,5.7
+2024-09-29,College Canteen,13.39,Sunday,9,1,24.2,5.7
+2024-09-29,Girls Hostel,10.88,Sunday,9,1,24.2,5.7
+2024-09-29,Library,2.76,Sunday,9,1,24.2,5.7
+2024-09-29,Main Academic Block,5.41,Sunday,9,1,24.2,5.7
+2024-09-29,Parking Area,2.04,Sunday,9,1,24.2,5.7
+2024-09-29,Sports Ground,9.9,Sunday,9,1,24.2,5.7
+2024-09-30,Administrative Block,9.81,Monday,9,0,22.1,5.2
+2024-09-30,Boys Hostel,18.24,Monday,9,0,22.1,5.2
+2024-09-30,College Canteen,23.41,Monday,9,0,22.1,5.2
+2024-09-30,Girls Hostel,10.94,Monday,9,0,22.1,5.2
+2024-09-30,Library,5.59,Monday,9,0,22.1,5.2
+2024-09-30,Main Academic Block,13.67,Monday,9,0,22.1,5.2
+2024-09-30,Parking Area,4.6,Monday,9,0,22.1,5.2
+2024-09-30,Sports Ground,3.9,Monday,9,0,22.1,5.2
+2024-10-01,Administrative Block,22.2,Tuesday,10,0,22.7,6.5
+2024-10-01,Boys Hostel,14.1,Tuesday,10,0,22.7,6.5
+2024-10-01,College Canteen,22.82,Tuesday,10,0,22.7,6.5
+2024-10-01,Girls Hostel,11.94,Tuesday,10,0,22.7,6.5
+2024-10-01,Library,5.44,Tuesday,10,0,22.7,6.5
+2024-10-01,Main Academic Block,12.16,Tuesday,10,0,22.7,6.5
+2024-10-01,Parking Area,3.97,Tuesday,10,0,22.7,6.5
+2024-10-01,Sports Ground,6.88,Tuesday,10,0,22.7,6.5
+2024-10-02,Administrative Block,8.81,Wednesday,10,0,23.7,3.1
+2024-10-02,Boys Hostel,18.52,Wednesday,10,0,23.7,3.1
+2024-10-02,College Canteen,20.29,Wednesday,10,0,23.7,3.1
+2024-10-02,Girls Hostel,15.54,Wednesday,10,0,23.7,3.1
+2024-10-02,Library,4.7,Wednesday,10,0,23.7,3.1
+2024-10-02,Main Academic Block,16.49,Wednesday,10,0,23.7,3.1
+2024-10-02,Parking Area,3.57,Wednesday,10,0,23.7,3.1
+2024-10-02,Sports Ground,6.17,Wednesday,10,0,23.7,3.1
+2024-10-03,Administrative Block,4.67,Thursday,10,0,23.9,5.4
+2024-10-03,Boys Hostel,11.36,Thursday,10,0,23.9,5.4
+2024-10-03,College Canteen,18.56,Thursday,10,0,23.9,5.4
+2024-10-03,Girls Hostel,11.92,Thursday,10,0,23.9,5.4
+2024-10-03,Library,13.8,Thursday,10,0,23.9,5.4
+2024-10-03,Main Academic Block,9.3,Thursday,10,0,23.9,5.4
+2024-10-03,Parking Area,3.35,Thursday,10,0,23.9,5.4
+2024-10-03,Sports Ground,5.57,Thursday,10,0,23.9,5.4
+2024-10-04,Administrative Block,6.62,Friday,10,0,25.0,7.5
+2024-10-04,Boys Hostel,11.4,Friday,10,0,25.0,7.5
+2024-10-04,College Canteen,,Friday,10,0,25.0,7.5
+2024-10-04,Girls Hostel,15.52,Friday,10,0,25.0,7.5
+2024-10-04,Library,7.14,Friday,10,0,25.0,7.5
+2024-10-04,Main Academic Block,12.08,Friday,10,0,25.0,7.5
+2024-10-04,Parking Area,4.54,Friday,10,0,25.0,7.5
+2024-10-04,Sports Ground,3.88,Friday,10,0,25.0,7.5
+2024-10-05,Administrative Block,3.15,Saturday,10,1,25.3,6.0
+2024-10-05,Boys Hostel,10.89,Saturday,10,1,25.3,6.0
+2024-10-05,College Canteen,14.25,Saturday,10,1,25.3,6.0
+2024-10-05,Girls Hostel,11.6,Saturday,10,1,25.3,6.0
+2024-10-05,Library,2.78,Saturday,10,1,25.3,6.0
+2024-10-05,Main Academic Block,2.28,Saturday,10,1,25.3,6.0
+2024-10-05,Parking Area,1.67,Saturday,10,1,25.3,6.0
+2024-10-05,Sports Ground,10.52,Saturday,10,1,25.3,6.0
+2024-10-06,Administrative Block,1.14,Sunday,10,1,26.1,7.1
+2024-10-06,Boys Hostel,14.77,Sunday,10,1,26.1,7.1
+2024-10-06,College Canteen,8.54,Sunday,10,1,26.1,7.1
+2024-10-06,Girls Hostel,16.95,Sunday,10,1,26.1,7.1
+2024-10-06,Library,4.03,Sunday,10,1,26.1,7.1
+2024-10-06,Main Academic Block,3.49,Sunday,10,1,26.1,7.1
+2024-10-06,Parking Area,2.97,Sunday,10,1,26.1,7.1
+2024-10-06,Sports Ground,12.19,Sunday,10,1,26.1,7.1
+2024-10-07,Administrative Block,3.9,Monday,10,0,24.7,5.5
+2024-10-07,Boys Hostel,11.09,Monday,10,0,24.7,5.5
+2024-10-07,College Canteen,27.2,Monday,10,0,24.7,5.5
+2024-10-07,Girls Hostel,7.81,Monday,10,0,24.7,5.5
+2024-10-07,Library,4.72,Monday,10,0,24.7,5.5
+2024-10-07,Main Academic Block,13.24,Monday,10,0,24.7,5.5
+2024-10-07,Parking Area,4.63,Monday,10,0,24.7,5.5
+2024-10-07,Sports Ground,3.16,Monday,10,0,24.7,5.5
+2024-10-08,Administrative Block,7.11,Tuesday,10,0,25.1,10.8
+2024-10-08,Boys Hostel,14.17,Tuesday,10,0,25.1,10.8
+2024-10-08,College Canteen,20.58,Tuesday,10,0,25.1,10.8
+2024-10-08,Girls Hostel,13.87,Tuesday,10,0,25.1,10.8
+2024-10-08,Library,5.76,Tuesday,10,0,25.1,10.8
+2024-10-08,Main Academic Block,13.01,Tuesday,10,0,25.1,10.8
+2024-10-08,Parking Area,3.83,Tuesday,10,0,25.1,10.8
+2024-10-08,Sports Ground,5.63,Tuesday,10,0,25.1,10.8
+2024-10-09,Administrative Block,7.31,Wednesday,10,0,23.5,7.8
+2024-10-09,Boys Hostel,12.17,Wednesday,10,0,23.5,7.8
+2024-10-09,College Canteen,19.99,Wednesday,10,0,23.5,7.8
+2024-10-09,Girls Hostel,11.91,Wednesday,10,0,23.5,7.8
+2024-10-09,Library,6.31,Wednesday,10,0,23.5,7.8
+2024-10-09,Main Academic Block,,Wednesday,10,0,23.5,7.8
+2024-10-09,Parking Area,4.11,Wednesday,10,0,23.5,7.8
+2024-10-09,Sports Ground,7.1,Wednesday,10,0,23.5,7.8
+2024-10-10,Administrative Block,6.45,Thursday,10,0,24.5,7.5
+2024-10-10,Boys Hostel,11.14,Thursday,10,0,24.5,7.5
+2024-10-10,College Canteen,25.47,Thursday,10,0,24.5,7.5
+2024-10-10,Girls Hostel,9.5,Thursday,10,0,24.5,7.5
+2024-10-10,Library,5.68,Thursday,10,0,24.5,7.5
+2024-10-10,Main Academic Block,12.45,Thursday,10,0,24.5,7.5
+2024-10-10,Parking Area,3.81,Thursday,10,0,24.5,7.5
+2024-10-10,Sports Ground,4.05,Thursday,10,0,24.5,7.5
+2024-10-11,Administrative Block,7.47,Friday,10,0,24.6,6.9
+2024-10-11,Boys Hostel,9.48,Friday,10,0,24.6,6.9
+2024-10-11,College Canteen,24.47,Friday,10,0,24.6,6.9
+2024-10-11,Girls Hostel,9.78,Friday,10,0,24.6,6.9
+2024-10-11,Library,5.74,Friday,10,0,24.6,6.9
+2024-10-11,Main Academic Block,12.3,Friday,10,0,24.6,6.9
+2024-10-11,Parking Area,3.98,Friday,10,0,24.6,6.9
+2024-10-11,Sports Ground,2.97,Friday,10,0,24.6,6.9
+2024-10-12,Administrative Block,1.77,Saturday,10,1,26.8,8.3
+2024-10-12,Boys Hostel,13.58,Saturday,10,1,26.8,8.3
+2024-10-12,College Canteen,11.61,Saturday,10,1,26.8,8.3
+2024-10-12,Girls Hostel,10.5,Saturday,10,1,26.8,8.3
+2024-10-12,Library,,Saturday,10,1,26.8,8.3
+2024-10-12,Main Academic Block,7.1,Saturday,10,1,26.8,8.3
+2024-10-12,Parking Area,2.27,Saturday,10,1,26.8,8.3
+2024-10-12,Sports Ground,11.15,Saturday,10,1,26.8,8.3
+2024-10-13,Administrative Block,1.25,Sunday,10,1,24.7,5.8
+2024-10-13,Boys Hostel,10.71,Sunday,10,1,24.7,5.8
+2024-10-13,College Canteen,13.89,Sunday,10,1,24.7,5.8
+2024-10-13,Girls Hostel,6.23,Sunday,10,1,24.7,5.8
+2024-10-13,Library,,Sunday,10,1,24.7,5.8
+2024-10-13,Main Academic Block,6.5,Sunday,10,1,24.7,5.8
+2024-10-13,Parking Area,3.51,Sunday,10,1,24.7,5.8
+2024-10-13,Sports Ground,9.38,Sunday,10,1,24.7,5.8
+2024-10-14,Administrative Block,21.33,Monday,10,0,22.7,2.2
+2024-10-14,Boys Hostel,7.94,Monday,10,0,22.7,2.2
+2024-10-14,College Canteen,26.62,Monday,10,0,22.7,2.2
+2024-10-14,Girls Hostel,39.54,Monday,10,0,22.7,2.2
+2024-10-14,Library,4.97,Monday,10,0,22.7,2.2
+2024-10-14,Main Academic Block,12.85,Monday,10,0,22.7,2.2
+2024-10-14,Parking Area,4.51,Monday,10,0,22.7,2.2
+2024-10-14,Sports Ground,2.49,Monday,10,0,22.7,2.2
+2024-10-15,Administrative Block,5.54,Tuesday,10,0,24.5,7.0
+2024-10-15,Boys Hostel,49.59,Tuesday,10,0,24.5,7.0
+2024-10-15,College Canteen,21.02,Tuesday,10,0,24.5,7.0
+2024-10-15,Girls Hostel,11.78,Tuesday,10,0,24.5,7.0
+2024-10-15,Library,7.1,Tuesday,10,0,24.5,7.0
+2024-10-15,Main Academic Block,9.38,Tuesday,10,0,24.5,7.0
+2024-10-15,Parking Area,3.19,Tuesday,10,0,24.5,7.0
+2024-10-15,Sports Ground,4.35,Tuesday,10,0,24.5,7.0
+2024-10-16,Administrative Block,9.07,Wednesday,10,0,24.2,9.3
+2024-10-16,Boys Hostel,13.9,Wednesday,10,0,24.2,9.3
+2024-10-16,College Canteen,15.8,Wednesday,10,0,24.2,9.3
+2024-10-16,Girls Hostel,10.37,Wednesday,10,0,24.2,9.3
+2024-10-16,Library,7.43,Wednesday,10,0,24.2,9.3
+2024-10-16,Main Academic Block,8.1,Wednesday,10,0,24.2,9.3
+2024-10-16,Parking Area,5.16,Wednesday,10,0,24.2,9.3
+2024-10-16,Sports Ground,4.06,Wednesday,10,0,24.2,9.3
+2024-10-17,Administrative Block,5.72,Thursday,10,0,25.5,4.9
+2024-10-17,Boys Hostel,15.17,Thursday,10,0,25.5,4.9
+2024-10-17,College Canteen,28.15,Thursday,10,0,25.5,4.9
+2024-10-17,Girls Hostel,14.71,Thursday,10,0,25.5,4.9
+2024-10-17,Library,6.56,Thursday,10,0,25.5,4.9
+2024-10-17,Main Academic Block,10.12,Thursday,10,0,25.5,4.9
+2024-10-17,Parking Area,5.68,Thursday,10,0,25.5,4.9
+2024-10-17,Sports Ground,5.21,Thursday,10,0,25.5,4.9
+2024-10-18,Administrative Block,5.84,Friday,10,0,25.2,4.5
+2024-10-18,Boys Hostel,14.88,Friday,10,0,25.2,4.5
+2024-10-18,College Canteen,31.77,Friday,10,0,25.2,4.5
+2024-10-18,Girls Hostel,8.88,Friday,10,0,25.2,4.5
+2024-10-18,Library,5.23,Friday,10,0,25.2,4.5
+2024-10-18,Main Academic Block,11.6,Friday,10,0,25.2,4.5
+2024-10-18,Parking Area,3.15,Friday,10,0,25.2,4.5
+2024-10-18,Sports Ground,7.31,Friday,10,0,25.2,4.5
+2024-10-19,Administrative Block,1.22,Saturday,10,1,22.9,6.9
+2024-10-19,Boys Hostel,12.53,Saturday,10,1,22.9,6.9
+2024-10-19,College Canteen,16.51,Saturday,10,1,22.9,6.9
+2024-10-19,Girls Hostel,8.72,Saturday,10,1,22.9,6.9
+2024-10-19,Library,3.77,Saturday,10,1,22.9,6.9
+2024-10-19,Main Academic Block,,Saturday,10,1,22.9,6.9
+2024-10-19,Parking Area,4.08,Saturday,10,1,22.9,6.9
+2024-10-19,Sports Ground,11.26,Saturday,10,1,22.9,6.9
+2024-10-20,Administrative Block,,Sunday,10,1,26.5,6.9
+2024-10-20,Boys Hostel,16.74,Sunday,10,1,26.5,6.9
+2024-10-20,College Canteen,13.96,Sunday,10,1,26.5,6.9
+2024-10-20,Girls Hostel,11.97,Sunday,10,1,26.5,6.9
+2024-10-20,Library,1.8,Sunday,10,1,26.5,6.9
+2024-10-20,Main Academic Block,8.45,Sunday,10,1,26.5,6.9
+2024-10-20,Parking Area,2.84,Sunday,10,1,26.5,6.9
+2024-10-20,Sports Ground,14.6,Sunday,10,1,26.5,6.9
+2024-10-21,Administrative Block,6.34,Monday,10,0,25.3,8.0
+2024-10-21,Boys Hostel,9.5,Monday,10,0,25.3,8.0
+2024-10-21,College Canteen,23.44,Monday,10,0,25.3,8.0
+2024-10-21,Girls Hostel,16.37,Monday,10,0,25.3,8.0
+2024-10-21,Library,4.41,Monday,10,0,25.3,8.0
+2024-10-21,Main Academic Block,9.65,Monday,10,0,25.3,8.0
+2024-10-21,Parking Area,3.02,Monday,10,0,25.3,8.0
+2024-10-21,Sports Ground,4.75,Monday,10,0,25.3,8.0
+2024-10-22,Administrative Block,7.65,Tuesday,10,0,25.0,7.5
+2024-10-22,Boys Hostel,15.13,Tuesday,10,0,25.0,7.5
+2024-10-22,College Canteen,23.61,Tuesday,10,0,25.0,7.5
+2024-10-22,Girls Hostel,11.3,Tuesday,10,0,25.0,7.5
+2024-10-22,Library,5.46,Tuesday,10,0,25.0,7.5
+2024-10-22,Main Academic Block,10.16,Tuesday,10,0,25.0,7.5
+2024-10-22,Parking Area,5.73,Tuesday,10,0,25.0,7.5
+2024-10-22,Sports Ground,6.03,Tuesday,10,0,25.0,7.5
+2024-10-23,Administrative Block,6.72,Wednesday,10,0,25.5,8.2
+2024-10-23,Boys Hostel,12.79,Wednesday,10,0,25.5,8.2
+2024-10-23,College Canteen,21.23,Wednesday,10,0,25.5,8.2
+2024-10-23,Girls Hostel,10.68,Wednesday,10,0,25.5,8.2
+2024-10-23,Library,6.14,Wednesday,10,0,25.5,8.2
+2024-10-23,Main Academic Block,8.74,Wednesday,10,0,25.5,8.2
+2024-10-23,Parking Area,4.71,Wednesday,10,0,25.5,8.2
+2024-10-23,Sports Ground,7.38,Wednesday,10,0,25.5,8.2
+2024-10-24,Administrative Block,7.57,Thursday,10,0,25.0,9.2
+2024-10-24,Boys Hostel,10.02,Thursday,10,0,25.0,9.2
+2024-10-24,College Canteen,21.44,Thursday,10,0,25.0,9.2
+2024-10-24,Girls Hostel,13.5,Thursday,10,0,25.0,9.2
+2024-10-24,Library,6.34,Thursday,10,0,25.0,9.2
+2024-10-24,Main Academic Block,16.53,Thursday,10,0,25.0,9.2
+2024-10-24,Parking Area,4.5,Thursday,10,0,25.0,9.2
+2024-10-24,Sports Ground,7.47,Thursday,10,0,25.0,9.2
+2024-10-25,Administrative Block,7.27,Friday,10,0,24.3,3.4
+2024-10-25,Boys Hostel,15.89,Friday,10,0,24.3,3.4
+2024-10-25,College Canteen,23.99,Friday,10,0,24.3,3.4
+2024-10-25,Girls Hostel,15.52,Friday,10,0,24.3,3.4
+2024-10-25,Library,4.97,Friday,10,0,24.3,3.4
+2024-10-25,Main Academic Block,9.63,Friday,10,0,24.3,3.4
+2024-10-25,Parking Area,4.51,Friday,10,0,24.3,3.4
+2024-10-25,Sports Ground,3.0,Friday,10,0,24.3,3.4
+2024-10-26,Administrative Block,0.98,Saturday,10,1,26.3,4.6
+2024-10-26,Boys Hostel,16.04,Saturday,10,1,26.3,4.6
+2024-10-26,College Canteen,11.89,Saturday,10,1,26.3,4.6
+2024-10-26,Girls Hostel,11.58,Saturday,10,1,26.3,4.6
+2024-10-26,Library,1.63,Saturday,10,1,26.3,4.6
+2024-10-26,Main Academic Block,4.15,Saturday,10,1,26.3,4.6
+2024-10-26,Parking Area,2.99,Saturday,10,1,26.3,4.6
+2024-10-26,Sports Ground,10.25,Saturday,10,1,26.3,4.6
+2024-10-27,Administrative Block,3.19,Sunday,10,1,25.6,5.1
+2024-10-27,Boys Hostel,16.75,Sunday,10,1,25.6,5.1
+2024-10-27,College Canteen,,Sunday,10,1,25.6,5.1
+2024-10-27,Girls Hostel,8.72,Sunday,10,1,25.6,5.1
+2024-10-27,Library,2.84,Sunday,10,1,25.6,5.1
+2024-10-27,Main Academic Block,3.32,Sunday,10,1,25.6,5.1
+2024-10-27,Parking Area,0.81,Sunday,10,1,25.6,5.1
+2024-10-27,Sports Ground,9.1,Sunday,10,1,25.6,5.1
+2024-10-28,Administrative Block,7.47,Monday,10,0,23.7,10.9
+2024-10-28,Boys Hostel,19.44,Monday,10,0,23.7,10.9
+2024-10-28,College Canteen,22.75,Monday,10,0,23.7,10.9
+2024-10-28,Girls Hostel,16.38,Monday,10,0,23.7,10.9
+2024-10-28,Library,7.52,Monday,10,0,23.7,10.9
+2024-10-28,Main Academic Block,11.7,Monday,10,0,23.7,10.9
+2024-10-28,Parking Area,5.33,Monday,10,0,23.7,10.9
+2024-10-28,Sports Ground,6.99,Monday,10,0,23.7,10.9
+2024-10-29,Administrative Block,8.62,Tuesday,10,0,25.7,4.7
+2024-10-29,Boys Hostel,13.29,Tuesday,10,0,25.7,4.7
+2024-10-29,College Canteen,17.74,Tuesday,10,0,25.7,4.7
+2024-10-29,Girls Hostel,13.38,Tuesday,10,0,25.7,4.7
+2024-10-29,Library,5.46,Tuesday,10,0,25.7,4.7
+2024-10-29,Main Academic Block,11.32,Tuesday,10,0,25.7,4.7
+2024-10-29,Parking Area,5.08,Tuesday,10,0,25.7,4.7
+2024-10-29,Sports Ground,5.31,Tuesday,10,0,25.7,4.7
+2024-10-30,Administrative Block,9.11,Wednesday,10,0,22.8,5.4
+2024-10-30,Boys Hostel,14.12,Wednesday,10,0,22.8,5.4
+2024-10-30,College Canteen,18.09,Wednesday,10,0,22.8,5.4
+2024-10-30,Girls Hostel,15.17,Wednesday,10,0,22.8,5.4
+2024-10-30,Library,5.57,Wednesday,10,0,22.8,5.4
+2024-10-30,Main Academic Block,7.6,Wednesday,10,0,22.8,5.4
+2024-10-30,Parking Area,4.75,Wednesday,10,0,22.8,5.4
+2024-10-30,Sports Ground,3.31,Wednesday,10,0,22.8,5.4
+2024-10-31,Administrative Block,5.24,Thursday,10,0,26.3,7.0
+2024-10-31,Boys Hostel,17.14,Thursday,10,0,26.3,7.0
+2024-10-31,College Canteen,19.81,Thursday,10,0,26.3,7.0
+2024-10-31,Girls Hostel,15.99,Thursday,10,0,26.3,7.0
+2024-10-31,Library,5.22,Thursday,10,0,26.3,7.0
+2024-10-31,Main Academic Block,9.41,Thursday,10,0,26.3,7.0
+2024-10-31,Parking Area,5.66,Thursday,10,0,26.3,7.0
+2024-10-31,Sports Ground,4.27,Thursday,10,0,26.3,7.0
+2024-11-01,Administrative Block,2.44,Friday,11,0,23.2,0.1
+2024-11-01,Boys Hostel,9.31,Friday,11,0,23.2,0.1
+2024-11-01,College Canteen,23.93,Friday,11,0,23.2,0.1
+2024-11-01,Girls Hostel,12.05,Friday,11,0,23.2,0.1
+2024-11-01,Library,4.67,Friday,11,0,23.2,0.1
+2024-11-01,Main Academic Block,10.15,Friday,11,0,23.2,0.1
+2024-11-01,Parking Area,3.27,Friday,11,0,23.2,0.1
+2024-11-01,Sports Ground,2.64,Friday,11,0,23.2,0.1
+2024-11-02,Administrative Block,3.02,Saturday,11,1,23.0,3.6
+2024-11-02,Boys Hostel,14.47,Saturday,11,1,23.0,3.6
+2024-11-02,College Canteen,,Saturday,11,1,23.0,3.6
+2024-11-02,Girls Hostel,8.73,Saturday,11,1,23.0,3.6
+2024-11-02,Library,1.65,Saturday,11,1,23.0,3.6
+2024-11-02,Main Academic Block,2.89,Saturday,11,1,23.0,3.6
+2024-11-02,Parking Area,2.68,Saturday,11,1,23.0,3.6
+2024-11-02,Sports Ground,12.3,Saturday,11,1,23.0,3.6
+2024-11-03,Administrative Block,1.07,Sunday,11,1,22.8,1.6
+2024-11-03,Boys Hostel,14.22,Sunday,11,1,22.8,1.6
+2024-11-03,College Canteen,8.33,Sunday,11,1,22.8,1.6
+2024-11-03,Girls Hostel,12.93,Sunday,11,1,22.8,1.6
+2024-11-03,Library,13.95,Sunday,11,1,22.8,1.6
+2024-11-03,Main Academic Block,2.15,Sunday,11,1,22.8,1.6
+2024-11-03,Parking Area,1.57,Sunday,11,1,22.8,1.6
+2024-11-03,Sports Ground,13.61,Sunday,11,1,22.8,1.6
+2024-11-04,Administrative Block,5.49,Monday,11,0,23.0,1.1
+2024-11-04,Boys Hostel,12.6,Monday,11,0,23.0,1.1
+2024-11-04,College Canteen,14.32,Monday,11,0,23.0,1.1
+2024-11-04,Girls Hostel,11.07,Monday,11,0,23.0,1.1
+2024-11-04,Library,15.91,Monday,11,0,23.0,1.1
+2024-11-04,Main Academic Block,12.22,Monday,11,0,23.0,1.1
+2024-11-04,Parking Area,4.32,Monday,11,0,23.0,1.1
+2024-11-04,Sports Ground,1.94,Monday,11,0,23.0,1.1
+2024-11-05,Administrative Block,5.12,Tuesday,11,0,24.2,0.6
+2024-11-05,Boys Hostel,,Tuesday,11,0,24.2,0.6
+2024-11-05,College Canteen,20.03,Tuesday,11,0,24.2,0.6
+2024-11-05,Girls Hostel,7.37,Tuesday,11,0,24.2,0.6
+2024-11-05,Library,5.78,Tuesday,11,0,24.2,0.6
+2024-11-05,Main Academic Block,7.74,Tuesday,11,0,24.2,0.6
+2024-11-05,Parking Area,4.96,Tuesday,11,0,24.2,0.6
+2024-11-05,Sports Ground,3.43,Tuesday,11,0,24.2,0.6
+2024-11-06,Administrative Block,6.29,Wednesday,11,0,23.3,3.0
+2024-11-06,Boys Hostel,15.03,Wednesday,11,0,23.3,3.0
+2024-11-06,College Canteen,15.44,Wednesday,11,0,23.3,3.0
+2024-11-06,Girls Hostel,11.31,Wednesday,11,0,23.3,3.0
+2024-11-06,Library,5.74,Wednesday,11,0,23.3,3.0
+2024-11-06,Main Academic Block,10.57,Wednesday,11,0,23.3,3.0
+2024-11-06,Parking Area,3.43,Wednesday,11,0,23.3,3.0
+2024-11-06,Sports Ground,3.26,Wednesday,11,0,23.3,3.0
+2024-11-07,Administrative Block,5.23,Thursday,11,0,21.4,0.0
+2024-11-07,Boys Hostel,10.78,Thursday,11,0,21.4,0.0
+2024-11-07,College Canteen,20.53,Thursday,11,0,21.4,0.0
+2024-11-07,Girls Hostel,12.29,Thursday,11,0,21.4,0.0
+2024-11-07,Library,2.39,Thursday,11,0,21.4,0.0
+2024-11-07,Main Academic Block,12.26,Thursday,11,0,21.4,0.0
+2024-11-07,Parking Area,5.86,Thursday,11,0,21.4,0.0
+2024-11-07,Sports Ground,4.79,Thursday,11,0,21.4,0.0
+2024-11-08,Administrative Block,5.85,Friday,11,0,22.7,3.2
+2024-11-08,Boys Hostel,10.92,Friday,11,0,22.7,3.2
+2024-11-08,College Canteen,20.54,Friday,11,0,22.7,3.2
+2024-11-08,Girls Hostel,11.19,Friday,11,0,22.7,3.2
+2024-11-08,Library,4.65,Friday,11,0,22.7,3.2
+2024-11-08,Main Academic Block,8.85,Friday,11,0,22.7,3.2
+2024-11-08,Parking Area,5.42,Friday,11,0,22.7,3.2
+2024-11-08,Sports Ground,5.33,Friday,11,0,22.7,3.2
+2024-11-09,Administrative Block,23.42,Saturday,11,1,22.6,0.3
+2024-11-09,Boys Hostel,21.28,Saturday,11,1,22.6,0.3
+2024-11-09,College Canteen,14.49,Saturday,11,1,22.6,0.3
+2024-11-09,Girls Hostel,11.58,Saturday,11,1,22.6,0.3
+2024-11-09,Library,2.16,Saturday,11,1,22.6,0.3
+2024-11-09,Main Academic Block,3.64,Saturday,11,1,22.6,0.3
+2024-11-09,Parking Area,1.62,Saturday,11,1,22.6,0.3
+2024-11-09,Sports Ground,10.16,Saturday,11,1,22.6,0.3
+2024-11-10,Administrative Block,2.53,Sunday,11,1,23.2,0.4
+2024-11-10,Boys Hostel,16.0,Sunday,11,1,23.2,0.4
+2024-11-10,College Canteen,14.62,Sunday,11,1,23.2,0.4
+2024-11-10,Girls Hostel,9.94,Sunday,11,1,23.2,0.4
+2024-11-10,Library,4.62,Sunday,11,1,23.2,0.4
+2024-11-10,Main Academic Block,2.46,Sunday,11,1,23.2,0.4
+2024-11-10,Parking Area,3.66,Sunday,11,1,23.2,0.4
+2024-11-10,Sports Ground,11.05,Sunday,11,1,23.2,0.4
+2024-11-11,Administrative Block,4.79,Monday,11,0,23.7,1.0
+2024-11-11,Boys Hostel,12.29,Monday,11,0,23.7,1.0
+2024-11-11,College Canteen,20.55,Monday,11,0,23.7,1.0
+2024-11-11,Girls Hostel,8.82,Monday,11,0,23.7,1.0
+2024-11-11,Library,4.82,Monday,11,0,23.7,1.0
+2024-11-11,Main Academic Block,12.51,Monday,11,0,23.7,1.0
+2024-11-11,Parking Area,4.22,Monday,11,0,23.7,1.0
+2024-11-11,Sports Ground,8.46,Monday,11,0,23.7,1.0
+2024-11-12,Administrative Block,9.54,Tuesday,11,0,23.0,3.2
+2024-11-12,Boys Hostel,14.37,Tuesday,11,0,23.0,3.2
+2024-11-12,College Canteen,18.72,Tuesday,11,0,23.0,3.2
+2024-11-12,Girls Hostel,10.51,Tuesday,11,0,23.0,3.2
+2024-11-12,Library,3.95,Tuesday,11,0,23.0,3.2
+2024-11-12,Main Academic Block,11.35,Tuesday,11,0,23.0,3.2
+2024-11-12,Parking Area,4.79,Tuesday,11,0,23.0,3.2
+2024-11-12,Sports Ground,6.89,Tuesday,11,0,23.0,3.2
+2024-11-13,Administrative Block,7.66,Wednesday,11,0,23.9,2.2
+2024-11-13,Boys Hostel,12.56,Wednesday,11,0,23.9,2.2
+2024-11-13,College Canteen,19.68,Wednesday,11,0,23.9,2.2
+2024-11-13,Girls Hostel,11.3,Wednesday,11,0,23.9,2.2
+2024-11-13,Library,5.63,Wednesday,11,0,23.9,2.2
+2024-11-13,Main Academic Block,9.74,Wednesday,11,0,23.9,2.2
+2024-11-13,Parking Area,5.12,Wednesday,11,0,23.9,2.2
+2024-11-13,Sports Ground,2.94,Wednesday,11,0,23.9,2.2
+2024-11-14,Administrative Block,6.89,Thursday,11,0,25.0,1.7
+2024-11-14,Boys Hostel,13.24,Thursday,11,0,25.0,1.7
+2024-11-14,College Canteen,11.57,Thursday,11,0,25.0,1.7
+2024-11-14,Girls Hostel,8.73,Thursday,11,0,25.0,1.7
+2024-11-14,Library,6.78,Thursday,11,0,25.0,1.7
+2024-11-14,Main Academic Block,9.23,Thursday,11,0,25.0,1.7
+2024-11-14,Parking Area,3.3,Thursday,11,0,25.0,1.7
+2024-11-14,Sports Ground,6.26,Thursday,11,0,25.0,1.7
+2024-11-15,Administrative Block,5.61,Friday,11,0,22.6,1.5
+2024-11-15,Boys Hostel,12.49,Friday,11,0,22.6,1.5
+2024-11-15,College Canteen,21.43,Friday,11,0,22.6,1.5
+2024-11-15,Girls Hostel,13.6,Friday,11,0,22.6,1.5
+2024-11-15,Library,7.16,Friday,11,0,22.6,1.5
+2024-11-15,Main Academic Block,8.61,Friday,11,0,22.6,1.5
+2024-11-15,Parking Area,5.32,Friday,11,0,22.6,1.5
+2024-11-15,Sports Ground,6.55,Friday,11,0,22.6,1.5
+2024-11-16,Administrative Block,1.09,Saturday,11,1,23.6,1.8
+2024-11-16,Boys Hostel,16.27,Saturday,11,1,23.6,1.8
+2024-11-16,College Canteen,8.24,Saturday,11,1,23.6,1.8
+2024-11-16,Girls Hostel,9.9,Saturday,11,1,23.6,1.8
+2024-11-16,Library,0.96,Saturday,11,1,23.6,1.8
+2024-11-16,Main Academic Block,4.45,Saturday,11,1,23.6,1.8
+2024-11-16,Parking Area,2.58,Saturday,11,1,23.6,1.8
+2024-11-16,Sports Ground,16.35,Saturday,11,1,23.6,1.8
+2024-11-17,Administrative Block,1.66,Sunday,11,1,23.9,1.4
+2024-11-17,Boys Hostel,18.15,Sunday,11,1,23.9,1.4
+2024-11-17,College Canteen,14.45,Sunday,11,1,23.9,1.4
+2024-11-17,Girls Hostel,8.72,Sunday,11,1,23.9,1.4
+2024-11-17,Library,2.53,Sunday,11,1,23.9,1.4
+2024-11-17,Main Academic Block,30.38,Sunday,11,1,23.9,1.4
+2024-11-17,Parking Area,1.7,Sunday,11,1,23.9,1.4
+2024-11-17,Sports Ground,11.85,Sunday,11,1,23.9,1.4
+2024-11-18,Administrative Block,4.91,Monday,11,0,23.5,2.3
+2024-11-18,Boys Hostel,12.7,Monday,11,0,23.5,2.3
+2024-11-18,College Canteen,25.02,Monday,11,0,23.5,2.3
+2024-11-18,Girls Hostel,12.4,Monday,11,0,23.5,2.3
+2024-11-18,Library,5.72,Monday,11,0,23.5,2.3
+2024-11-18,Main Academic Block,12.67,Monday,11,0,23.5,2.3
+2024-11-18,Parking Area,5.7,Monday,11,0,23.5,2.3
+2024-11-18,Sports Ground,4.51,Monday,11,0,23.5,2.3
+2024-11-19,Administrative Block,5.61,Tuesday,11,0,24.7,1.7
+2024-11-19,Boys Hostel,13.07,Tuesday,11,0,24.7,1.7
+2024-11-19,College Canteen,11.4,Tuesday,11,0,24.7,1.7
+2024-11-19,Girls Hostel,11.66,Tuesday,11,0,24.7,1.7
+2024-11-19,Library,4.58,Tuesday,11,0,24.7,1.7
+2024-11-19,Main Academic Block,12.14,Tuesday,11,0,24.7,1.7
+2024-11-19,Parking Area,3.99,Tuesday,11,0,24.7,1.7
+2024-11-19,Sports Ground,6.03,Tuesday,11,0,24.7,1.7
+2024-11-20,Administrative Block,8.56,Wednesday,11,0,23.8,1.6
+2024-11-20,Boys Hostel,,Wednesday,11,0,23.8,1.6
+2024-11-20,College Canteen,21.59,Wednesday,11,0,23.8,1.6
+2024-11-20,Girls Hostel,9.75,Wednesday,11,0,23.8,1.6
+2024-11-20,Library,4.1,Wednesday,11,0,23.8,1.6
+2024-11-20,Main Academic Block,11.68,Wednesday,11,0,23.8,1.6
+2024-11-20,Parking Area,4.61,Wednesday,11,0,23.8,1.6
+2024-11-20,Sports Ground,5.41,Wednesday,11,0,23.8,1.6
+2024-11-21,Administrative Block,8.4,Thursday,11,0,22.7,1.5
+2024-11-21,Boys Hostel,9.26,Thursday,11,0,22.7,1.5
+2024-11-21,College Canteen,18.93,Thursday,11,0,22.7,1.5
+2024-11-21,Girls Hostel,8.61,Thursday,11,0,22.7,1.5
+2024-11-21,Library,6.18,Thursday,11,0,22.7,1.5
+2024-11-21,Main Academic Block,9.84,Thursday,11,0,22.7,1.5
+2024-11-21,Parking Area,2.73,Thursday,11,0,22.7,1.5
+2024-11-21,Sports Ground,6.46,Thursday,11,0,22.7,1.5
+2024-11-22,Administrative Block,7.48,Friday,11,0,22.8,1.7
+2024-11-22,Boys Hostel,13.9,Friday,11,0,22.8,1.7
+2024-11-22,College Canteen,23.05,Friday,11,0,22.8,1.7
+2024-11-22,Girls Hostel,13.07,Friday,11,0,22.8,1.7
+2024-11-22,Library,4.11,Friday,11,0,22.8,1.7
+2024-11-22,Main Academic Block,12.77,Friday,11,0,22.8,1.7
+2024-11-22,Parking Area,4.3,Friday,11,0,22.8,1.7
+2024-11-22,Sports Ground,5.09,Friday,11,0,22.8,1.7
+2024-11-23,Administrative Block,3.13,Saturday,11,1,18.9,2.5
+2024-11-23,Boys Hostel,16.73,Saturday,11,1,18.9,2.5
+2024-11-23,College Canteen,9.11,Saturday,11,1,18.9,2.5
+2024-11-23,Girls Hostel,10.62,Saturday,11,1,18.9,2.5
+2024-11-23,Library,2.99,Saturday,11,1,18.9,2.5
+2024-11-23,Main Academic Block,0.14,Saturday,11,1,18.9,2.5
+2024-11-23,Parking Area,3.33,Saturday,11,1,18.9,2.5
+2024-11-23,Sports Ground,13.83,Saturday,11,1,18.9,2.5
+2024-11-24,Administrative Block,2.14,Sunday,11,1,25.5,2.6
+2024-11-24,Boys Hostel,11.19,Sunday,11,1,25.5,2.6
+2024-11-24,College Canteen,11.66,Sunday,11,1,25.5,2.6
+2024-11-24,Girls Hostel,15.7,Sunday,11,1,25.5,2.6
+2024-11-24,Library,16.11,Sunday,11,1,25.5,2.6
+2024-11-24,Main Academic Block,0.6,Sunday,11,1,25.5,2.6
+2024-11-24,Parking Area,2.2,Sunday,11,1,25.5,2.6
+2024-11-24,Sports Ground,11.15,Sunday,11,1,25.5,2.6
+2024-11-25,Administrative Block,5.27,Monday,11,0,23.1,3.5
+2024-11-25,Boys Hostel,10.0,Monday,11,0,23.1,3.5
+2024-11-25,College Canteen,20.62,Monday,11,0,23.1,3.5
+2024-11-25,Girls Hostel,9.58,Monday,11,0,23.1,3.5
+2024-11-25,Library,4.33,Monday,11,0,23.1,3.5
+2024-11-25,Main Academic Block,10.84,Monday,11,0,23.1,3.5
+2024-11-25,Parking Area,3.76,Monday,11,0,23.1,3.5
+2024-11-25,Sports Ground,3.98,Monday,11,0,23.1,3.5
+2024-11-26,Administrative Block,7.92,Tuesday,11,0,20.9,1.8
+2024-11-26,Boys Hostel,9.66,Tuesday,11,0,20.9,1.8
+2024-11-26,College Canteen,13.73,Tuesday,11,0,20.9,1.8
+2024-11-26,Girls Hostel,10.24,Tuesday,11,0,20.9,1.8
+2024-11-26,Library,5.32,Tuesday,11,0,20.9,1.8
+2024-11-26,Main Academic Block,11.97,Tuesday,11,0,20.9,1.8
+2024-11-26,Parking Area,3.05,Tuesday,11,0,20.9,1.8
+2024-11-26,Sports Ground,5.32,Tuesday,11,0,20.9,1.8
+2024-11-27,Administrative Block,6.2,Wednesday,11,0,20.2,1.9
+2024-11-27,Boys Hostel,11.42,Wednesday,11,0,20.2,1.9
+2024-11-27,College Canteen,18.44,Wednesday,11,0,20.2,1.9
+2024-11-27,Girls Hostel,10.22,Wednesday,11,0,20.2,1.9
+2024-11-27,Library,5.48,Wednesday,11,0,20.2,1.9
+2024-11-27,Main Academic Block,11.79,Wednesday,11,0,20.2,1.9
+2024-11-27,Parking Area,3.0,Wednesday,11,0,20.2,1.9
+2024-11-27,Sports Ground,6.69,Wednesday,11,0,20.2,1.9
+2024-11-28,Administrative Block,7.34,Thursday,11,0,25.9,1.8
+2024-11-28,Boys Hostel,9.34,Thursday,11,0,25.9,1.8
+2024-11-28,College Canteen,16.52,Thursday,11,0,25.9,1.8
+2024-11-28,Girls Hostel,11.51,Thursday,11,0,25.9,1.8
+2024-11-28,Library,3.06,Thursday,11,0,25.9,1.8
+2024-11-28,Main Academic Block,7.42,Thursday,11,0,25.9,1.8
+2024-11-28,Parking Area,4.31,Thursday,11,0,25.9,1.8
+2024-11-28,Sports Ground,1.9,Thursday,11,0,25.9,1.8
+2024-11-29,Administrative Block,4.89,Friday,11,0,22.3,2.0
+2024-11-29,Boys Hostel,11.07,Friday,11,0,22.3,2.0
+2024-11-29,College Canteen,28.44,Friday,11,0,22.3,2.0
+2024-11-29,Girls Hostel,6.19,Friday,11,0,22.3,2.0
+2024-11-29,Library,4.9,Friday,11,0,22.3,2.0
+2024-11-29,Main Academic Block,12.24,Friday,11,0,22.3,2.0
+2024-11-29,Parking Area,3.08,Friday,11,0,22.3,2.0
+2024-11-29,Sports Ground,4.37,Friday,11,0,22.3,2.0
+2024-11-30,Administrative Block,1.45,Saturday,11,1,22.8,1.9
+2024-11-30,Boys Hostel,14.4,Saturday,11,1,22.8,1.9
+2024-11-30,College Canteen,10.61,Saturday,11,1,22.8,1.9
+2024-11-30,Girls Hostel,8.53,Saturday,11,1,22.8,1.9
+2024-11-30,Library,2.58,Saturday,11,1,22.8,1.9
+2024-11-30,Main Academic Block,2.5,Saturday,11,1,22.8,1.9
+2024-11-30,Parking Area,3.79,Saturday,11,1,22.8,1.9
+2024-11-30,Sports Ground,10.75,Saturday,11,1,22.8,1.9

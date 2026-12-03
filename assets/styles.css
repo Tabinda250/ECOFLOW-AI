@@ -1,0 +1,394 @@
+/* ============================================================
+   EcoFlow AI — Premium Stylesheet
+   Color Palette:
+     Primary:    #123D32  (deep forest green)
+     Secondary:  #16866A  (eco green)
+     Background: #F7F8F3  (soft off-white)
+     Dark:       #14251F  (near black)
+     Accent:     #C5A66A  (warm gold)
+   ============================================================ */
+
+/* --- CSS Variables --- */
+:root {
+  --color-primary:    #123D32;
+  --color-secondary:  #16866A;
+  --color-background: #F7F8F3;
+  --color-dark:       #14251F;
+  --color-accent:     #C5A66A;
+  --color-light:      #E8EDE4;
+  --color-white:      #FFFFFF;
+  --color-danger:     #E05252;
+  --color-warning:    #E09332;
+  --color-success:    #16866A;
+  --color-info:       #5285E0;
+
+  --radius-sm:  6px;
+  --radius-md:  12px;
+  --radius-lg:  20px;
+
+  --shadow-sm:  0 1px 4px rgba(18, 61, 50, 0.08);
+  --shadow-md:  0 4px 16px rgba(18, 61, 50, 0.12);
+  --shadow-lg:  0 8px 32px rgba(18, 61, 50, 0.18);
+
+  --transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+/* --- Global Reset & Base --- */
+html, body, [class*="css"] {
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  color: var(--color-dark);
+}
+
+/* --- Metric Card --- */
+.metric-card {
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border-left: 4px solid var(--color-primary);
+  padding: 1.2rem 1.4rem;
+  margin-bottom: 0.8rem;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.metric-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+  border-left-color: var(--color-secondary);
+}
+
+.metric-card .metric-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-secondary);
+  margin-bottom: 0.3rem;
+}
+
+.metric-card .metric-value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  line-height: 1.1;
+}
+
+.metric-card .metric-delta {
+  font-size: 0.82rem;
+  color: var(--color-secondary);
+  margin-top: 0.25rem;
+}
+
+/* --- KPI Card --- */
+.kpi-card {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  border-radius: var(--radius-md);
+  padding: 1.4rem 1.6rem;
+  color: var(--color-white);
+  box-shadow: var(--shadow-md);
+  margin-bottom: 0.8rem;
+  transition: var(--transition);
+}
+
+.kpi-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-3px);
+}
+
+.kpi-card .kpi-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.kpi-card .kpi-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.82;
+  margin-bottom: 0.4rem;
+}
+
+.kpi-card .kpi-value {
+  font-size: 2.2rem;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+.kpi-card .kpi-sub {
+  font-size: 0.8rem;
+  opacity: 0.75;
+  margin-top: 0.3rem;
+}
+
+/* --- Priority Badges --- */
+.badge {
+  display: inline-block;
+  padding: 0.22em 0.72em;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.badge-high {
+  background: rgba(224, 82, 82, 0.14);
+  color: var(--color-danger);
+  border: 1px solid rgba(224, 82, 82, 0.35);
+}
+
+.badge-medium {
+  background: rgba(224, 147, 50, 0.14);
+  color: var(--color-warning);
+  border: 1px solid rgba(224, 147, 50, 0.35);
+}
+
+.badge-low {
+  background: rgba(22, 134, 106, 0.14);
+  color: var(--color-success);
+  border: 1px solid rgba(22, 134, 106, 0.35);
+}
+
+/* --- Data Table --- */
+.eco-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.eco-table thead th {
+  background: var(--color-primary);
+  color: var(--color-white);
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.eco-table tbody tr {
+  border-bottom: 1px solid var(--color-light);
+  transition: background 0.15s;
+}
+
+.eco-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.eco-table tbody tr:hover {
+  background: rgba(22, 134, 106, 0.06);
+}
+
+.eco-table tbody td {
+  padding: 0.65rem 1rem;
+  color: var(--color-dark);
+}
+
+/* --- Sidebar Logo Area --- */
+.sidebar-logo {
+  text-align: center;
+  padding: 1.5rem 1rem 1rem;
+  border-bottom: 1px solid rgba(197, 166, 106, 0.3);
+  margin-bottom: 1rem;
+}
+
+.sidebar-logo .logo-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.sidebar-logo .logo-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  letter-spacing: -0.02em;
+}
+
+.sidebar-logo .logo-subtitle {
+  font-size: 0.72rem;
+  color: var(--color-secondary);
+  opacity: 0.85;
+  letter-spacing: 0.04em;
+  margin-top: 0.2rem;
+}
+
+.sidebar-logo .version-badge {
+  display: inline-block;
+  margin-top: 0.6rem;
+  padding: 0.18em 0.65em;
+  background: rgba(197, 166, 106, 0.18);
+  color: var(--color-accent);
+  border: 1px solid rgba(197, 166, 106, 0.4);
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+/* --- Section Header --- */
+.section-header {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  border-left: 4px solid var(--color-secondary);
+  padding-left: 0.75rem;
+  margin-bottom: 1rem;
+  letter-spacing: -0.01em;
+}
+
+/* --- Alert Banner --- */
+.alert-banner {
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.alert-info {
+  background: rgba(82, 133, 224, 0.1);
+  border-left: 4px solid var(--color-info);
+  color: #2a4a8a;
+}
+
+.alert-success {
+  background: rgba(22, 134, 106, 0.1);
+  border-left: 4px solid var(--color-success);
+  color: var(--color-primary);
+}
+
+.alert-warning {
+  background: rgba(224, 147, 50, 0.1);
+  border-left: 4px solid var(--color-warning);
+  color: #7a4a0a;
+}
+
+.alert-danger {
+  background: rgba(224, 82, 82, 0.1);
+  border-left: 4px solid var(--color-danger);
+  color: #8a2020;
+}
+
+/* --- Route Step Badge --- */
+.route-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--color-light);
+  border-radius: var(--radius-sm);
+  padding: 0.3rem 0.7rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin: 0.2rem;
+}
+
+.route-step .step-num {
+  background: var(--color-secondary);
+  color: white;
+  border-radius: 50%;
+  width: 1.4em;
+  height: 1.4em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75em;
+  font-weight: 800;
+}
+
+/* --- Scrollbar --- */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(18, 61, 50, 0.3);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-secondary);
+}
+
+/* --- Streamlit overrides --- */
+.stButton > button {
+  background: var(--color-secondary) !important;
+  color: white !important;
+  border: none !important;
+  border-radius: var(--radius-sm) !important;
+  font-weight: 600 !important;
+  transition: var(--transition) !important;
+}
+
+.stButton > button:hover {
+  background: var(--color-primary) !important;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm) !important;
+}
+
+div[data-testid="metric-container"] {
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1.1rem;
+  box-shadow: var(--shadow-sm);
+  border-left: 4px solid var(--color-secondary);
+}
+
+/* --- Sidebar Navigation Styling --- */
+[data-testid="stSidebarNav"] {
+  padding-top: 0.5rem;
+}
+
+/* Hide raw app.py entry if shown in sidebar navigation */
+[data-testid="stSidebarNav"] ul li:has(a[href$="/"]),
+[data-testid="stSidebarNav"] ul li:has(a[href$="/app"]) {
+  display: none !important;
+}
+
+[data-testid="stSidebarNav"] span {
+  font-weight: 600;
+  font-size: 0.92rem;
+  letter-spacing: -0.01em;
+  text-transform: none !important;
+}
+
+[data-testid="stSidebarNav"] a {
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+  padding: 0.45rem 0.75rem;
+  margin-bottom: 0.2rem;
+}
+
+[data-testid="stSidebarNav"] a:hover {
+  background: rgba(22, 134, 106, 0.08);
+}
+
+[data-testid="stSidebarNav"] a[aria-current="page"] {
+  background: rgba(22, 134, 106, 0.14) !important;
+  border-left: 3px solid var(--color-secondary);
+  font-weight: 700;
+}
+
+/* Headings consistency */
+h1, h2, h3, h4, .section-header {
+  text-transform: none !important;
+  font-family: 'Inter', system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
